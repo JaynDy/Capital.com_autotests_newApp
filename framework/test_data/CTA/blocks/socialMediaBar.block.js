@@ -95,7 +95,7 @@ export const socialMediaBar = {
     // MEDIA BTN
     downloadAppStoreBtn: {
       locator: `footer [data-type="footer_Ios"]`,
-      expectedHrefContains: "https://app.appsflyer.com/id1230088754",
+      expectedHrefContains: "https://capitalcom.onelink.me/700515151",
       expectation: {
         authorised: "opens external link",
         unauthorised: "opens external link",
@@ -105,7 +105,7 @@ export const socialMediaBar = {
     },
     getGooglePlayBtn: {
       locator: `footer [data-type="footer_Googl"]`,
-      expectedHrefContains: "https://app.appsflyer.com/com.capital.trading",
+      expectedHrefContains: "https://capitalcom.onelink.me/700515151",
       expectation: {
         authorised: "opens external link",
         unauthorised: "opens external link",
@@ -115,8 +115,7 @@ export const socialMediaBar = {
     },
     exploreAppGalleryBtn: {
       locator: `footer [data-type="footer_Huawei"]`,
-      expectedHrefContains:
-        "https://app.appsflyer.com/com.capital.trading.huawei-huawei",
+      expectedHrefContains: "https://capitalcom.onelink.me/dooT/",
       expectation: {
         authorised: "opens external link",
         unauthorised: "opens external link",

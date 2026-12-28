@@ -18,6 +18,7 @@ export const riskWarningBlock = {
       licenseText: {
         SCB: ["F245"],
         CySEC: ["354252"],
+        CMA: ["20200000176"],
       },
       expectation: {
         authorised: "exist corresponding license",
