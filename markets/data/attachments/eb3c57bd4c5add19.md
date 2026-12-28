@@ -1,0 +1,1666 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: cta/generated.cta.spec.js >> financeNews page | mostTradedMarketsBlock | tradedBtn
+- Location: tests/cta/generated.cta.spec.js:37:7
+
+# Error details
+
+```
+Error: expect(locator).toBeVisible() failed
+
+Locator: locator('[data-type="wdg_most_traded_btn"]').first()
+Expected: visible
+Timeout: 5000ms
+Error: element(s) not found
+
+Call log:
+  - Expect "toBeVisible" with timeout 5000ms
+  - waiting for locator('[data-type="wdg_most_traded_btn"]').first()
+
+```
+
+```yaml
+- banner:
+  - text: CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage.
+  - strong: 80.96% of retail investor accounts lose money when trading CFDs with this provider.
+  - text: You should consider whether you understand how CFDs work and whether you can afford to take the high risk of losing your money.
+  - link "Capital.com":
+    - /url: /en-int
+    - img
+  - navigation:
+    - button "Trading":
+      - button "Trading"
+    - button "Markets":
+      - button "Markets"
+    - link "Pricing":
+      - /url: /en-int/ways-to-trade/fees-and-charges
+    - button "About":
+      - button "About"
+  - button "en"
+  - button "Log In"
+  - button "Open account"
+- paragraph:
+  - link "Home":
+    - /url: /en-int
+  - text: •Finance news
+- heading "News and Analysis" [level=1]
+- paragraph: Latest updates on markets, finance, politics, and more — all in one place.
+- link "All":
+  - /url: /en-int/news
+- link "Forex":
+  - /url: /en-int/news?category=forex
+- link "Shares":
+  - /url: /en-int/news?category=stocks
+- link "Indices":
+  - /url: /en-int/news?category=indices
+- link "Commodities":
+  - /url: /en-int/news?category=commodities
+- link "Cryptocurrencies":
+  - /url: /en-int/news?category=cryptocurrencies
+- main:
+  - heading "News roundup" [level=2]
+  - text: The top business and political stories moving markets and making headlines worldwide.
+  - button
+  - text: Reuters News 26 minutes ago
+  - link "Presidents of Finland, Ukraine discuss Russian cruise missile incident":
+    - /url: /en-int/news/presidents-of-finland-ukraine-discuss-russian-cruise-missile-incident
+    - strong: Presidents of Finland, Ukraine discuss Russian cruise missile incident
+  - button
+  - text: Reuters News an hour ago
+  - link "Firm dollar, Fed rate hike bets keep gold under pressure":
+    - /url: /en-int/news/firm-dollar-fed-rate-hike-bets-keep-gold-under-pressure
+    - strong: Firm dollar, Fed rate hike bets keep gold under pressure
+  - button "Gold -1.06%"
+  - button "Silver -2.22%"
+  - button "Palladium -0.86%"
+  - button
+  - text: Reuters News 6 hours ago
+  - link "INDIA RUPEE-Rupee hits one-month low on firm dollar, waning foreign equity inflows":
+    - /url: /en-int/news/india-rupee-rupee-hits-one-month-low-on-firm-dollar-waning-foreign
+    - strong: INDIA RUPEE-Rupee hits one-month low on firm dollar, waning foreign equity inflows
+  - button "MSCI +1.54%"
+  - button "USD/INR +0.6%"
+  - button
+  - text: Reuters News 7 hours ago
+  - link "Trump calls Taiwan part of China in social media post":
+    - /url: /en-int/news/trump-calls-taiwan-part-of-china-in-social-media-post
+    - strong: Trump calls Taiwan part of China in social media post
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - button "TSM -1.27%"
+  - button
+  - text: Reuters News 8 hours ago
+  - link "INDIA STOCKS-Indian shares open lower dragged by lenders":
+    - /url: /en-int/news/india-stocks-indian-shares-open-lower-dragged-by-lenders
+    - strong: INDIA STOCKS-Indian shares open lower dragged by lenders
+  - button "REMX +0.21%"
+  - button "ARKI 0.00%"
+  - button "WQTM +0.22%"
+  - button
+  - text: Reuters News 17 hours ago
+  - link "Soccer-Rashford helps fire Man Utd out of drop zone, Joao Pedro treble lifts Chelsea":
+    - /url: /en-int/news/soccer-rashford-helps-fire-man-utd-out-of-drop-zone-joao
+    - strong: Soccer-Rashford helps fire Man Utd out of drop zone, Joao Pedro treble lifts Chelsea
+  - button
+  - text: Reuters News 22:09 (UTC), 26 December 2026
+  - link "Soccer-Al-Hilal coach Inzaghi undergoes emergency surgery ahead of Al-Nassr derby":
+    - /url: /en-int/news/soccer-al-hilal-coach-inzaghi-undergoes-emergency-surgery-ahead-of-al-nassr-derby
+    - strong: Soccer-Al-Hilal coach Inzaghi undergoes emergency surgery ahead of Al-Nassr derby
+  - button
+  - text: Reuters News 00:52 (UTC), 26 December 2026
+  - link "Japan residents sue GLP to halt data centre project, first suit against developer":
+    - /url: /en-int/news/japan-residents-sue-glp-to-halt-data-centre-project-first
+    - strong: Japan residents sue GLP to halt data centre project, first suit against developer
+  - button
+  - text: Reuters News 07:16 (UTC), 25 December 2026
+  - link "China stocks log worst week in two months as tighter US chip curbs hit sentiment":
+    - /url: /en-int/news/china-stocks-log-worst-week-in-two-months-as-tighter
+    - strong: China stocks log worst week in two months as tighter US chip curbs hit sentiment
+  - button "6886 -1.58%"
+  - button
+  - text: Reuters News 20:31 (UTC), 24 December 2026
+  - link "Gold heads for third straight weekly loss on Fed rate hike concerns":
+    - /url: /en-int/news/gold-heads-for-third-straight-weekly-loss-on-fed-rate
+    - strong: Gold heads for third straight weekly loss on Fed rate hike concerns
+  - button "Gold -1.06%"
+  - button "Silver -2.22%"
+  - button "Palladium -0.86%"
+  - button "Load more"
+- complementary:
+  - strong: Latest News
+  - text: Cision 2 minutes ago
+  - link "Dates of periodic reports publication in 2027":
+    - /url: /en-int/news/dates-of-periodic-reports-publication-in-2027
+    - strong: Dates of periodic reports publication in 2027
+  - button
+  - text: Reuters News 3 minutes ago
+  - link "Macron calls U.S. strikes on Cuba a violation of international law":
+    - /url: /en-int/news/macron-calls-u-s-strikes-on-cuba-a-violation-of-international
+    - strong: Macron calls U.S. strikes on Cuba a violation of international law
+  - text: Public Technologies 4 minutes ago
+  - link "Hanx Biopharmaceuticals Discloses Share Buyback in HKEX Next Day Return":
+    - /url: /en-int/news/hanx-biopharmaceuticals-discloses-share-buyback-in-hkex-next-day-return
+    - strong: Hanx Biopharmaceuticals Discloses Share Buyback in HKEX Next Day Return
+  - button
+  - text: Reuters News 5 minutes ago
+  - link "Indonesia to charge new levy on some miners":
+    - /url: /en-int/news/indonesia-to-charge-new-levy-on-some-miners
+    - strong: Indonesia to charge new levy on some miners
+  - button
+  - text: Reuters News 6 minutes ago
+  - link "Lufthansa cabin crew reject proposed labour deal, union says":
+    - /url: /en-int/news/lufthansa-cabin-crew-reject-proposed-labour-deal-union-says
+    - strong: Lufthansa cabin crew reject proposed labour deal, union says
+  - button "LHA -0.39%"
+  - button
+  - button
+  - text: Reuters News 7 minutes ago
+  - link "Romania sells 497.0 million lei of July 2030 bonds":
+    - /url: /en-int/news/romania-sells-497-0-million-lei-of-july-2030-bonds
+    - strong: Romania sells 497.0 million lei of July 2030 bonds
+  - text: Newsfile 7 minutes ago
+  - 'link "Caterpillar Inc. (CAT) Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 19, 2027 - Contact Bronstein, Gewirtz & Grossman"':
+    - /url: /en-int/news/caterpillar-inc-cat-investors-class-action-lawsuit-filed-lead
+    - strong: "Caterpillar Inc. (CAT) Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 19, 2027 - Contact Bronstein, Gewirtz & Grossman"
+  - button "CAT -1.4%"
+  - text: GlobeNewswire 7 minutes ago
+  - 'link "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Portillo''s Inc. (NASDAQ: PTLO) — Investors Who Suffered Losses Are Encouraged to Contact the Firm"':
+    - /url: /en-int/news/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action
+    - strong: "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Portillo's Inc. (NASDAQ: PTLO) — Investors Who Suffered Losses Are Encouraged to Contact the Firm"
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - button "PTLO +0.19%"
+  - text: GlobeNewswire 7 minutes ago
+  - 'link "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Alibaba Group Holding Limited (NYSE: BABA) — Investors Who Suffered Losses Are Encouraged to Contact the Firm"':
+    - /url: /en-int/news/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action
+    - strong: "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Alibaba Group Holding Limited (NYSE: BABA) — Investors Who Suffered Losses Are Encouraged to Contact the Firm"
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - button "BABA -2.63%"
+  - text: GlobeNewswire 7 minutes ago
+  - 'link "Montauk Renewables, Inc. (NASDAQ: MNTK) Investors: Class Action Lawsuit Filed – Lead Plaintiff Deadline January 25, 2027 – Contact Bronstein, Gewirtz & Grossman"':
+    - /url: /en-int/news/montauk-renewables-inc-nasdaq-mntk-investors-class-action-lawsuit-filed
+    - strong: "Montauk Renewables, Inc. (NASDAQ: MNTK) Investors: Class Action Lawsuit Filed – Lead Plaintiff Deadline January 25, 2027 – Contact Bronstein, Gewirtz & Grossman"
+  - text: GlobeNewswire 7 minutes ago
+  - 'link "Caterpillar Inc. (NYSE: CAT) Investors: Class Action Lawsuit Filed – Lead Plaintiff Deadline February 19, 2027 – Contact Bronstein, Gewirtz & Grossman"':
+    - /url: /en-int/news/caterpillar-inc-nyse-cat-investors-class-action-lawsuit-filed
+    - strong: "Caterpillar Inc. (NYSE: CAT) Investors: Class Action Lawsuit Filed – Lead Plaintiff Deadline February 19, 2027 – Contact Bronstein, Gewirtz & Grossman"
+  - button "CAT -1.4%"
+  - text: GlobeNewswire 7 minutes ago
+  - 'link "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against EyePoint, Inc. (NASDAQ: EYPT) — Investors Who Suffered Losses Are Encouraged to Contact the Firm"':
+    - /url: /en-int/news/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action
+    - strong: "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against EyePoint, Inc. (NASDAQ: EYPT) — Investors Who Suffered Losses Are Encouraged to Contact the Firm"
+  - button "EYPT 0.00%"
+  - text: GlobeNewswire 7 minutes ago
+  - 'link "Medline Inc. (NASDAQ: MDLN) Investors: Class Action Lawsuit Filed – Lead Plaintiff Deadline January 25, 2027 – Contact Bronstein, Gewirtz & Grossman"':
+    - /url: /en-int/news/medline-inc-nasdaq-mdln-investors-class-action-lawsuit-filed
+    - strong: "Medline Inc. (NASDAQ: MDLN) Investors: Class Action Lawsuit Filed – Lead Plaintiff Deadline January 25, 2027 – Contact Bronstein, Gewirtz & Grossman"
+  - text: GlobeNewswire 7 minutes ago
+  - 'link "Red Cat Holdings, Inc. (NASDAQ: RCAT) Investors: Class Action Lawsuit Filed – Lead Plaintiff Deadline February 5, 2027 – Contact Bronstein, Gewirtz & Grossman"':
+    - /url: /en-int/news/red-cat-holdings-inc-nasdaq-rcat-investors-class-action-lawsuit
+    - strong: "Red Cat Holdings, Inc. (NASDAQ: RCAT) Investors: Class Action Lawsuit Filed – Lead Plaintiff Deadline February 5, 2027 – Contact Bronstein, Gewirtz & Grossman"
+  - button "RCAT +8.56%"
+  - text: GlobeNewswire 7 minutes ago
+  - 'link "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against CVRx, Inc. (NASDAQ: CVRX) — Investors Who Suffered Losses Are Encouraged to Contact the Firm"':
+    - /url: /en-int/news/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action
+    - strong: "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against CVRx, Inc. (NASDAQ: CVRX) — Investors Who Suffered Losses Are Encouraged to Contact the Firm"
+  - button "CVRX -2.33%"
+  - text: GlobeNewswire 7 minutes ago
+  - 'link "Guggenheim Strategic Opportunities Fund (NYSE: GOF) Investors: Class Action Lawsuit Filed – Lead Plaintiff Deadline January 25, 2027 – Contact Bronstein, Gewirtz & Grossman"':
+    - /url: /en-int/news/guggenheim-strategic-opportunities-fund-nyse-gof-investors-class-action-lawsuit
+    - strong: "Guggenheim Strategic Opportunities Fund (NYSE: GOF) Investors: Class Action Lawsuit Filed – Lead Plaintiff Deadline January 25, 2027 – Contact Bronstein, Gewirtz & Grossman"
+  - button "MSFT -0.65%"
+  - button "ORCL -2.81%"
+  - button "PLTR -1.34%"
+  - text: GlobeNewswire 7 minutes ago
+  - 'link "Trip.com Group Limited (NASDAQ: TCOM) Investors: Class Action Lawsuit Filed – Lead Plaintiff Deadline January 25, 2027 – Contact Bronstein, Gewirtz & Grossman"':
+    - /url: /en-int/news/trip-com-group-limited-nasdaq-tcom-investors-class-action-lawsuit-filed
+    - strong: "Trip.com Group Limited (NASDAQ: TCOM) Investors: Class Action Lawsuit Filed – Lead Plaintiff Deadline January 25, 2027 – Contact Bronstein, Gewirtz & Grossman"
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - button "TCOMusd -0.99%"
+  - text: GlobeNewswire 7 minutes ago
+  - 'link "SRX Global Inc. f/k/a SRx Health Solutions, Inc. (NYSE: SRXH) Investors: Securities Class Action Filed Over EMJ Crypto Acquisition – Lead Plaintiff Deadline February 8, 2027 – Contact Bronstein, Gewirtz & Grossman"':
+    - /url: /en-int/news/srx-global-inc-f/k/a-srx-health-solutions-inc-nyse-srxh
+    - strong: "SRX Global Inc. f/k/a SRx Health Solutions, Inc. (NYSE: SRXH) Investors: Securities Class Action Filed Over EMJ Crypto Acquisition – Lead Plaintiff Deadline February 8, 2027 – Contact Bronstein, Gewirtz & Grossman"
+  - button "MSTR -4.01%"
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - text: GlobeNewswire 7 minutes ago
+  - 'link "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Everest Group, Ltd. (NYSE: EG) — Investors Who Suffered Losses Are Encouraged to Contact the Firm"':
+    - /url: /en-int/news/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action
+    - strong: "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Everest Group, Ltd. (NYSE: EG) — Investors Who Suffered Losses Are Encouraged to Contact the Firm"
+  - text: GlobeNewswire 7 minutes ago
+  - 'link "Alignment Healthcare, Inc. (NASDAQ: ALHC) Investors: Class Action Lawsuit Filed – Lead Plaintiff Deadline February 19, 2027 – Contact Bronstein, Gewirtz & Grossman"':
+    - /url: /en-int/news/alignment-healthcare-inc-nasdaq-alhc-investors-class-action-lawsuit-filed
+    - strong: "Alignment Healthcare, Inc. (NASDAQ: ALHC) Investors: Class Action Lawsuit Filed – Lead Plaintiff Deadline February 19, 2027 – Contact Bronstein, Gewirtz & Grossman"
+  - button "ALHC +1.14%"
+  - text: GlobeNewswire 7 minutes ago
+  - 'link "Applied Aerospace & Defense, Inc. (NYSE: AADX) IPO Investors: Class Action Lawsuit Filed – Lead Plaintiff Deadline February 22, 2027 – Contact Bronstein, Gewirtz & Grossman"':
+    - /url: /en-int/news/applied-aerospace-defense-inc-nyse-aadx-ipo-investors-class
+    - strong: "Applied Aerospace & Defense, Inc. (NYSE: AADX) IPO Investors: Class Action Lawsuit Filed – Lead Plaintiff Deadline February 22, 2027 – Contact Bronstein, Gewirtz & Grossman"
+  - button "AADX -0.7%"
+  - text: GlobeNewswire 7 minutes ago
+  - 'link "Magnitude International Limited (NASDAQ: MAGH) Investors and IPO Purchasers: Class Action Lawsuit Filed – Lead Plaintiff Deadline February 2, 2027 – Contact Bronstein, Gewirtz & Grossman"':
+    - /url: /en-int/news/magnitude-international-limited-nasdaq-magh-investors-and-ipo-purchasers-class
+    - strong: "Magnitude International Limited (NASDAQ: MAGH) Investors and IPO Purchasers: Class Action Lawsuit Filed – Lead Plaintiff Deadline February 2, 2027 – Contact Bronstein, Gewirtz & Grossman"
+  - text: GlobeNewswire 7 minutes ago
+  - 'link "NuScale Power Corporation (NYSE: SMR) Investors: Class Action Lawsuit Filed – Lead Plaintiff Deadline January 11, 2027 – Contact Bronstein, Gewirtz & Grossman"':
+    - /url: /en-int/news/nuscale-power-corporation-nyse-smr-investors-class-action-lawsuit-filed
+    - strong: "NuScale Power Corporation (NYSE: SMR) Investors: Class Action Lawsuit Filed – Lead Plaintiff Deadline January 11, 2027 – Contact Bronstein, Gewirtz & Grossman"
+  - button "SMR -4.34%"
+  - text: GlobeNewswire 7 minutes ago
+  - 'link "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Yiren Digital Ltd. (NYSE: YRD) — Investors Who Suffered Losses Are Encouraged to Contact the Firm."':
+    - /url: /en-int/news/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action
+    - strong: "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Yiren Digital Ltd. (NYSE: YRD) — Investors Who Suffered Losses Are Encouraged to Contact the Firm."
+  - button "YRD +3.87%"
+  - text: GlobeNewswire 7 minutes ago
+  - 'link "Cerebras Systems Inc. (NASDAQ: CBRS) IPO Investors: Class Action Lawsuit Filed – Lead Plaintiff Deadline February 22, 2027 – Contact Bronstein, Gewirtz & Grossman"':
+    - /url: /en-int/news/cerebras-systems-inc-nasdaq-cbrs-ipo-investors-class-action-lawsuit
+    - strong: "Cerebras Systems Inc. (NASDAQ: CBRS) IPO Investors: Class Action Lawsuit Filed – Lead Plaintiff Deadline February 22, 2027 – Contact Bronstein, Gewirtz & Grossman"
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - text: Public Technologies 8 minutes ago
+  - link "Brisanet Seeks Shareholder Ratification of R$ 28.5 Million Interest on Equity Payment":
+    - /url: /en-int/news/brisanet-seeks-shareholder-ratification-of-r-28-5-million-interest-on
+    - strong: Brisanet Seeks Shareholder Ratification of R$ 28.5 Million Interest on Equity Payment
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - text: Public Technologies 8 minutes ago
+  - link "Zhejiang Taimei Medical Files HKEX Next Day Disclosure Return on Share Buyback":
+    - /url: /en-int/news/zhejiang-taimei-medical-files-hkex-next-day-disclosure-return-on
+    - strong: Zhejiang Taimei Medical Files HKEX Next Day Disclosure Return on Share Buyback
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - text: GlobeNewswire 9 minutes ago
+  - link "Fixing of coupon rates - Nykredit Realkredit A/S":
+    - /url: /en-int/news/fixing-of-coupon-rates-nykredit-realkredit-a/s
+    - strong: Fixing of coupon rates - Nykredit Realkredit A/S
+  - button
+  - text: Reuters News 9 minutes ago
+  - link "Vestel Elektronik - Completes Financial Restructuring Negotiations With Turkish Financial Institutions":
+    - /url: /en-int/news/vestel-elektronik-completes-financial-restructuring-negotiations-with-turkish-financial
+    - strong: Vestel Elektronik - Completes Financial Restructuring Negotiations With Turkish Financial Institutions
+  - button "RKLB -2.96%"
+  - button "QBTS -4.48%"
+  - button "HIMS -2.73%"
+  - button
+  - text: Reuters News 10 minutes ago
+  - link "Avio Successfully Launches Six Nimbus Sar Satellites With Vega C On December 28":
+    - /url: /en-int/news/avio-successfully-launches-six-nimbus-sar-satellites-with-vega-c
+    - strong: Avio Successfully Launches Six Nimbus Sar Satellites With Vega C On December 28
+  - text: Reuters News 10 minutes ago
+  - link "China 'strongly condemns' US strike on Cuba, urges immediate stop to military operations":
+    - /url: /en-int/news/china-strongly-condemns-us-strike-on-cuba-urges-immediate-stop
+    - strong: China 'strongly condemns' US strike on Cuba, urges immediate stop to military operations
+  - button "0753 -2.27%"
+  - text: Public Technologies 11 minutes ago
+  - link "Bitrue Says Fed Guidance May Matter More for Bitcoin Than Expected January Rate Hike":
+    - /url: /en-int/news/bitrue-says-fed-guidance-may-matter-more-for-bitcoin-than
+    - strong: Bitrue Says Fed Guidance May Matter More for Bitcoin Than Expected January Rate Hike
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - button "BTC/USD -2.96%"
+  - text: Public Technologies 11 minutes ago
+  - link "Sunac Services Files Next-Day Disclosure Return to HKEX on Share Buyback":
+    - /url: /en-int/news/sunac-services-files-next-day-disclosure-return-to-hkex-on-share
+    - strong: Sunac Services Files Next-Day Disclosure Return to HKEX on Share Buyback
+  - button "1918 -10.34%"
+  - text: Newsfile 12 minutes ago
+  - link "Kaplan Fox Encourages Investors of FMC Corporation (FMC) to Contact the Firm Before the Securities Class Action Deadline on January 19, 2027":
+    - /url: /en-int/news/kaplan-fox-encourages-investors-of-fmc-corporation-fmc-to-contact
+    - strong: Kaplan Fox Encourages Investors of FMC Corporation (FMC) to Contact the Firm Before the Securities Class Action Deadline on January 19, 2027
+  - button "BAC -0.61%"
+  - button "FMC +3.68%"
+  - button "ALVd -0.14%"
+  - text: Inderes 12 minutes ago
+  - 'link "Aiforia Technologies Plc: Share subscriptions based on stock options 2016A"':
+    - /url: /en-int/news/aiforia-technologies-plc-share-subscriptions-based-on-stock-options-2016a
+    - strong: "Aiforia Technologies Plc: Share subscriptions based on stock options 2016A"
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - text: Reuters News 13 minutes ago
+  - link "Cuba's Diaz-Canel rejects US justification for strike, says military ready to respond":
+    - /url: /en-int/news/cuba-s-diaz-canel-rejects-us-justification-for-strike-says-military-ready
+    - strong: Cuba's Diaz-Canel rejects US justification for strike, says military ready to respond
+  - button
+  - text: Reuters News 14 minutes ago
+  - link "Hengtong Optic-Electric Adjusts A-Share Private Placement Plan":
+    - /url: /en-int/news/hengtong-optic-electric-adjusts-a-share-private-placement-plan
+    - strong: Hengtong Optic-Electric Adjusts A-Share Private Placement Plan
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - text: Public Technologies 15 minutes ago
+  - link "Foshan Haitian Files HKEX Next Day Disclosure Return Announcing Share Cancellation":
+    - /url: /en-int/news/foshan-haitian-files-hkex-next-day-disclosure-return-announcing-share
+    - strong: Foshan Haitian Files HKEX Next Day Disclosure Return Announcing Share Cancellation
+  - button "3288 0.00%"
+  - button
+  - button
+  - text: Reuters News 15 minutes ago
+  - link "France expresses serious concerns after U.S. strikes against Cuba":
+    - /url: /en-int/news/france-expresses-serious-concerns-after-u-s-strikes-against-cuba
+    - strong: France expresses serious concerns after U.S. strikes against Cuba
+  - text: GlobeNewswire 19 minutes ago
+  - 'link "BIRK Shareholder Notification: Birkenstock Faces Securities Fraud Investigation After 23% Drop -- Investors Notified to Contact BFA Law"':
+    - /url: /en-int/news/birk-shareholder-notification-birkenstock-faces-securities-fraud-investigation-after-23
+    - strong: "BIRK Shareholder Notification: Birkenstock Faces Securities Fraud Investigation After 23% Drop -- Investors Notified to Contact BFA Law"
+  - button "TSLA -2.1%"
+  - button "QBTS -4.48%"
+  - button "HIMS -2.73%"
+  - text: Public Technologies 20 minutes ago
+  - link "China Eastern Files HKEX Next-Day Return Disclosing Share Buyback for Cancellation":
+    - /url: /en-int/news/china-eastern-files-hkex-next-day-return-disclosing-share-buyback-for
+    - strong: China Eastern Files HKEX Next-Day Return Disclosing Share Buyback for Cancellation
+  - button "0670 -2.45%"
+  - text: Public Technologies 21 minutes ago
+  - link "China Sunshine Paper Seeks Shareholder Approval for Continuing Connected Transactions":
+    - /url: /en-int/news/china-sunshine-paper-seeks-shareholder-approval-for-continuing-connected-transactions
+    - strong: China Sunshine Paper Seeks Shareholder Approval for Continuing Connected Transactions
+  - text: Public Technologies 22 minutes ago
+  - link "FF EAI Robotics Ecosystem Holds Annual Shareholder Meeting":
+    - /url: /en-int/news/ff-eai-robotics-ecosystem-holds-annual-shareholder-meeting
+    - strong: FF EAI Robotics Ecosystem Holds Annual Shareholder Meeting
+  - button "CHH +0.59%"
+  - text: Inderes 22 minutes ago
+  - 'link "Correction: Aiforia Technologies Plc – Managers’ Transactions – Federico Sebastiani"':
+    - /url: /en-int/news/correction-aiforia-technologies-plc-managers-transactions-federico-sebastiani
+    - strong: "Correction: Aiforia Technologies Plc – Managers’ Transactions – Federico Sebastiani"
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - button
+  - text: Reuters News 22 minutes ago
+  - link "World reacts to US military strikes on Cuba":
+    - /url: /en-int/news/world-reacts-to-us-military-strikes-on-cuba
+    - strong: World reacts to US military strikes on Cuba
+  - text: ACCESS Newswire 22 minutes ago
+  - 'link "PCT Investor Alert: PureCycle Technologies, Inc. Securities Class Action Notice - Contact Levi & Korsinsky"':
+    - /url: /en-int/news/pct-investor-alert-purecycle-technologies-inc-securities-class-action-notice
+    - strong: "PCT Investor Alert: PureCycle Technologies, Inc. Securities Class Action Notice - Contact Levi & Korsinsky"
+  - button "PCTus +4.84%"
+  - text: Reuters News 24 minutes ago
+  - link "Rare earth stocks climb after Trump lets China AI chip bill become law":
+    - /url: /en-int/news/rare-earth-stocks-climb-after-trump-lets-china-ai-chip
+    - strong: Rare earth stocks climb after Trump lets China AI chip bill become law
+  - button "USAR +9.03%"
+  - button "MP +2.8%"
+  - button "CRML +2.45%"
+  - text: Public Technologies 25 minutes ago
+  - link "Yum China Awards Controller Lu Xueling 42 Restricted Stock Units as Dividend Equivalents":
+    - /url: /en-int/news/yum-china-awards-controller-lu-xueling-42-restricted-stock-units
+    - strong: Yum China Awards Controller Lu Xueling 42 Restricted Stock Units as Dividend Equivalents
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - button "YUMC +1.25%"
+  - text: Public Technologies 26 minutes ago
+  - link "Unisound Ai Technology Files HKEX Next Day Disclosure Return Announcing Share Buyback":
+    - /url: /en-int/news/unisound-ai-technology-files-hkex-next-day-disclosure-return-announcing
+    - strong: Unisound Ai Technology Files HKEX Next Day Disclosure Return Announcing Share Buyback
+  - button "MSTR -4.01%"
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - button
+  - text: Reuters News 26 minutes ago
+  - link "Presidents of Finland, Ukraine discuss Russian cruise missile incident":
+    - /url: /en-int/news/presidents-of-finland-ukraine-discuss-russian-cruise-missile-incident
+    - strong: Presidents of Finland, Ukraine discuss Russian cruise missile incident
+  - text: Public Technologies 26 minutes ago
+  - link "Yum China Grants Chief People Officer Jerry Ding 67 Restricted Stock Units as Dividend Equivalents":
+    - /url: /en-int/news/yum-china-grants-chief-people-officer-jerry-ding-67-restricted
+    - strong: Yum China Grants Chief People Officer Jerry Ding 67 Restricted Stock Units as Dividend Equivalents
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - button "YUMC +1.25%"
+  - text: Public Technologies 27 minutes ago
+  - link "Indosat Announces Extraordinary Shareholders Meeting":
+    - /url: /en-int/news/indosat-announces-extraordinary-shareholders-meeting
+    - strong: Indosat Announces Extraordinary Shareholders Meeting
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - text: Public Technologies 27 minutes ago
+  - link "Yum China Awards Chief Supply Chain Officer 110 Restricted Stock Units as Dividend Equivalents":
+    - /url: /en-int/news/yum-china-awards-chief-supply-chain-officer-110-restricted-stock
+    - strong: Yum China Awards Chief Supply Chain Officer 110 Restricted Stock Units as Dividend Equivalents
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - button "YUMC +1.25%"
+  - text: Public Technologies 28 minutes ago
+  - link "Concord New Energy Files HKEX Return Disclosing Share Buyback for Cancellation":
+    - /url: /en-int/news/concord-new-energy-files-hkex-return-disclosing-share-buyback-for
+    - strong: Concord New Energy Files HKEX Return Disclosing Share Buyback for Cancellation
+  - button "0182 +3.51%"
+  - button
+  - text: Reuters News 29 minutes ago
+  - link "Soybeans fall as Trump warns chip law to harm US-China relations":
+    - /url: /en-int/news/soybeans-fall-as-trump-warns-chip-law-to-harm-us-china-relations
+    - strong: Soybeans fall as Trump warns chip law to harm US-China relations
+  - button "Corn -0.28%"
+  - button "Soybean -1.4%"
+  - text: Public Technologies 29 minutes ago
+  - link "Yum China awards CTO Leila Zhang 82 restricted stock units as dividend equivalents":
+    - /url: /en-int/news/yum-china-awards-cto-leila-zhang-82-restricted-stock-units
+    - strong: Yum China awards CTO Leila Zhang 82 restricted stock units as dividend equivalents
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - button "YUMC +1.25%"
+  - text: Public Technologies 29 minutes ago
+  - link "Yum China grants CFO Adrian Ding 192 restricted stock units as dividend equivalents":
+    - /url: /en-int/news/yum-china-grants-cfo-adrian-ding-192-restricted-stock-units
+    - strong: Yum China grants CFO Adrian Ding 192 restricted stock units as dividend equivalents
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - button "YUMC +1.25%"
+  - text: Public Technologies 30 minutes ago
+  - link "Leverage Shares issues USD 264,000 in collateralised exchange-traded notes":
+    - /url: /en-int/news/leverage-shares-issues-usd-264-000-in-collateralised-exchange-traded-notes
+    - strong: Leverage Shares issues USD 264,000 in collateralised exchange-traded notes
+  - button "SOX4 +7.73%"
+  - button
+  - text: Reuters News 31 minutes ago
+  - link "Brazil condemns US strike on Cuba 'in the strongest possible terms'":
+    - /url: /en-int/news/brazil-condemns-us-strike-on-cuba-in-the-strongest-possible
+    - strong: Brazil condemns US strike on Cuba 'in the strongest possible terms'
+  - text: Public Technologies 31 minutes ago
+  - link "PT Uni-Charm Indonesia Holds Extraordinary Shareholders Meeting":
+    - /url: /en-int/news/pt-uni-charm-indonesia-holds-extraordinary-shareholders-meeting
+    - strong: PT Uni-Charm Indonesia Holds Extraordinary Shareholders Meeting
+  - text: Public Technologies 31 minutes ago
+  - link "Yum China awards Pizza Hut chief Jeff Kuai 138 restricted stock units as dividend equivalents":
+    - /url: /en-int/news/yum-china-awards-pizza-hut-chief-jeff-kuai-138-restricted
+    - strong: Yum China awards Pizza Hut chief Jeff Kuai 138 restricted stock units as dividend equivalents
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - button "YUM +1.27%"
+  - text: Public Technologies 32 minutes ago
+  - link "Yum China awards KFC General Manager Wang Warton 219 restricted stock units as dividend equivalents":
+    - /url: /en-int/news/yum-china-awards-kfc-general-manager-wang-warton-219-restricted
+    - strong: Yum China awards KFC General Manager Wang Warton 219 restricted stock units as dividend equivalents
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - button "YUM +1.27%"
+  - text: Public Technologies 33 minutes ago
+  - link "Skjern Bank Proposes Cancellation of 98,560 Repurchased Shares at 2027 AGM":
+    - /url: /en-int/news/skjern-bank-proposes-cancellation-of-98-560-repurchased-shares-at-2027
+    - strong: Skjern Bank Proposes Cancellation of 98,560 Repurchased Shares at 2027 AGM
+  - text: Reuters News 33 minutes ago
+  - link "LIVE MARKETS-US strikes on Cuba? Don't let it spoil the holidays":
+    - /url: /en-int/news/live-markets-us-strikes-on-cuba-don-t-let-it-spoil-the
+    - strong: LIVE MARKETS-US strikes on Cuba? Don't let it spoil the holidays
+  - button "DE40 -0.4%"
+  - button "UK100 -0.3%"
+  - button "FR40 -0.1%"
+  - text: Public Technologies 34 minutes ago
+  - link "Yum China Grants Chief Legal Officer 65 Restricted Stock Units as Dividend Equivalents":
+    - /url: /en-int/news/yum-china-grants-chief-legal-officer-65-restricted-stock-units
+    - strong: Yum China Grants Chief Legal Officer 65 Restricted Stock Units as Dividend Equivalents
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - button "YUMC +1.25%"
+  - button
+  - text: Reuters News 34 minutes ago
+  - link "Cuba's Diaz-Canel rejects US justification for strike, says military ready to respond":
+    - /url: /en-int/news/cuba-s-diaz-canel-rejects-us-justification-for-strike-says-military-ready
+    - strong: Cuba's Diaz-Canel rejects US justification for strike, says military ready to respond
+  - text: Public Technologies 35 minutes ago
+  - link "Nayuki Holdings Files HKEX Return Disclosing Share Buyback for Cancellation":
+    - /url: /en-int/news/nayuki-holdings-files-hkex-return-disclosing-share-buyback-for-cancellation
+    - strong: Nayuki Holdings Files HKEX Return Disclosing Share Buyback for Cancellation
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - button
+  - text: Reuters News 36 minutes ago
+  - link "China 'strongly condemns' US strike on Cuba, urges immediate stop to military operations":
+    - /url: /en-int/news/china-strongly-condemns-us-strike-on-cuba-urges-immediate-stop
+    - strong: China 'strongly condemns' US strike on Cuba, urges immediate stop to military operations
+  - text: Public Technologies 36 minutes ago
+  - link "Yum China Grants CEO Joey Wat 1,130 Restricted Stock Units as Dividend Equivalents":
+    - /url: /en-int/news/yum-china-grants-ceo-joey-wat-1-130-restricted-stock-units
+    - strong: Yum China Grants CEO Joey Wat 1,130 Restricted Stock Units as Dividend Equivalents
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - button "YUMC +1.25%"
+  - text: Public Technologies 37 minutes ago
+  - link "Nayuki Holdings Files HKEX Return Disclosing Share Buyback for Cancellation":
+    - /url: /en-int/news/nayuki-holdings-files-hkex-return-disclosing-share-buyback-for-cancellation
+    - strong: Nayuki Holdings Files HKEX Return Disclosing Share Buyback for Cancellation
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - text: Newsfile 37 minutes ago
+  - link "Kaplan Fox Encourages Investors of NuScale Power Corporation (SMR) to Contact the Firm Before the Securities Class Action Deadline on January 11, 2027":
+    - /url: /en-int/news/kaplan-fox-encourages-investors-of-nuscale-power-corporation-smr-to
+    - strong: Kaplan Fox Encourages Investors of NuScale Power Corporation (SMR) to Contact the Firm Before the Securities Class Action Deadline on January 11, 2027
+  - button "SMR -4.34%"
+  - button "ALVd -0.14%"
+  - button "FLR -0.04%"
+  - text: Stockholm Stock Exchange 40 minutes ago
+  - link "Lift of Suspension in Candles Scandinavia AB at FNSE":
+    - /url: /en-int/news/lift-of-suspension-in-candles-scandinavia-ab-at-fnse
+    - strong: Lift of Suspension in Candles Scandinavia AB at FNSE
+  - button "NDAQ -0.17%"
+  - button
+  - text: Reuters News 42 minutes ago
+  - link "Asia Naphtha/Gasoline-Naphtha little changed; KPC offers January cargo":
+    - /url: /en-int/news/asia-naphtha/gasoline-naphtha-little-changed-kpc-offers-january-cargo
+    - strong: Asia Naphtha/Gasoline-Naphtha little changed; KPC offers January cargo
+  - button "Natural Gas -7.26%"
+  - button "Gasoline +0.6%"
+  - text: GlobeNewswire 42 minutes ago
+  - link "SIMPPLE Ltd. Announces Commencement of AI Platform Development through U.S. Subsidiary VectNex Inc.":
+    - /url: /en-int/news/simpple-ltd-announces-commencement-of-ai-platform-development-through-u-s
+    - strong: SIMPPLE Ltd. Announces Commencement of AI Platform Development through U.S. Subsidiary VectNex Inc.
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - text: Reuters News 45 minutes ago
+  - link "Kyrgyz parliament speaker backs surrogacy ban for foreigners after 22 babies found in private home":
+    - /url: /en-int/news/kyrgyz-parliament-speaker-backs-surrogacy-ban-for-foreigners-after-22
+    - strong: Kyrgyz parliament speaker backs surrogacy ban for foreigners after 22 babies found in private home
+  - text: Public Technologies 45 minutes ago
+  - link "Trust drives bank choice for 61.5% of US consumers, Teleperformance study finds":
+    - /url: /en-int/news/trust-drives-bank-choice-for-61-5-of-us-consumers-teleperformance
+    - strong: Trust drives bank choice for 61.5% of US consumers, Teleperformance study finds
+  - button "RCF +0.51%"
+  - button
+  - text: GlobeNewswire 45 minutes ago
+  - 'link "RH Shareholder Notification: RH Faces Securities Fraud Investigation After 23% Drop -- Investors Notified to Contact BFA Law"':
+    - /url: /en-int/news/rh-shareholder-notification-rh-faces-securities-fraud-investigation-after-23
+    - strong: "RH Shareholder Notification: RH Faces Securities Fraud Investigation After 23% Drop -- Investors Notified to Contact BFA Law"
+  - button "TSLA -2.1%"
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - text: Reuters News 46 minutes ago
+  - link "American Airlines says all flights to and from Cuba may be impacted":
+    - /url: /en-int/news/american-airlines-says-all-flights-to-and-from-cuba-may
+    - strong: American Airlines says all flights to and from Cuba may be impacted
+  - button "AAL -1.71%"
+  - button
+  - text: GlobeNewswire 46 minutes ago
+  - 'link "PCT Shareholder Notification: PureCycle Hit with Securities Fraud Class Action After 33% Drop -- Investors Notified to Contact BFA Law by February 16 Deadline"':
+    - /url: /en-int/news/pct-shareholder-notification-purecycle-hit-with-securities-fraud-class-action
+    - strong: "PCT Shareholder Notification: PureCycle Hit with Securities Fraud Class Action After 33% Drop -- Investors Notified to Contact BFA Law by February 16 Deadline"
+  - button "TSLA -2.1%"
+  - button "TEVA -1.64%"
+  - button "PCTus +4.84%"
+  - button
+  - button
+  - text: Reuters News 46 minutes ago
+  - link "Candles Scandinavia To Launch AI-Supported Operating Model At German Unit HashtagYou":
+    - /url: /en-int/news/candles-scandinavia-to-launch-ai-supported-operating-model-at-german-unit
+    - strong: Candles Scandinavia To Launch AI-Supported Operating Model At German Unit HashtagYou
+  - button "QBTS -4.48%"
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - text: Public Technologies 47 minutes ago
+  - link "Guangdong Huayan Robotics Files HKEX Next Day Disclosure Return on Share Buyback for Cancellation":
+    - /url: /en-int/news/guangdong-huayan-robotics-files-hkex-next-day-disclosure-return-on
+    - strong: Guangdong Huayan Robotics Files HKEX Next Day Disclosure Return on Share Buyback for Cancellation
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - button "CAR +2.14%"
+  - text: Public Technologies 47 minutes ago
+  - link "BlackRock cuts total voting rights in Brenntag to 5.27% from 5.33%":
+    - /url: /en-int/news/blackrock-cuts-total-voting-rights-in-brenntag-to-5-27-from
+    - strong: BlackRock cuts total voting rights in Brenntag to 5.27% from 5.33%
+  - button "BLK +1.12%"
+  - button "BNR +0.59%"
+  - text: Public Technologies 47 minutes ago
+  - link "Graf Global Holds Extraordinary Shareholder Meeting":
+    - /url: /en-int/news/graf-global-holds-extraordinary-shareholder-meeting
+    - strong: Graf Global Holds Extraordinary Shareholder Meeting
+  - text: Public Technologies 47 minutes ago
+  - link "First Majestic seeks shareholder approval for share issuance to acquire Endeavour Silver":
+    - /url: /en-int/news/first-majestic-seeks-shareholder-approval-for-share-issuance-to-acquire
+    - strong: First Majestic seeks shareholder approval for share issuance to acquire Endeavour Silver
+  - button "AG -2.37%"
+  - button "EXK +0.12%"
+  - text: Public Technologies 48 minutes ago
+  - link "First Majestic Shareholders to Vote on Endeavour Silver Acquisition":
+    - /url: /en-int/news/first-majestic-shareholders-to-vote-on-endeavour-silver-acquisition
+    - strong: First Majestic Shareholders to Vote on Endeavour Silver Acquisition
+  - button "AG -2.37%"
+  - button "EXK +0.12%"
+  - text: Public Technologies 48 minutes ago
+  - link "TSMC VP Yuan Lipen Reports Acquisition of USD 64,460 in Common Shares":
+    - /url: /en-int/news/tsmc-vp-yuan-lipen-reports-acquisition-of-usd-64-460-in
+    - strong: TSMC VP Yuan Lipen Reports Acquisition of USD 64,460 in Common Shares
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - button "TSM -1.27%"
+  - text: Public Technologies 48 minutes ago
+  - link "YUM! Brands refinances debt with $1 billion term loan, $2 billion revolving credit facility":
+    - /url: /en-int/news/yum-brands-refinances-debt-with-1-billion-term-loan-2
+    - strong: YUM! Brands refinances debt with $1 billion term loan, $2 billion revolving credit facility
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - button "YUM +1.27%"
+  - text: Public Technologies 49 minutes ago
+  - link "Greenfire shareholders to vote on acquisition by Strathcona":
+    - /url: /en-int/news/greenfire-shareholders-to-vote-on-acquisition-by-strathcona
+    - strong: Greenfire shareholders to vote on acquisition by Strathcona
+  - text: Public Technologies 49 minutes ago
+  - link "Greenfire Resources Seeks Shareholder Approval for Arrangement With Strathcona Resources":
+    - /url: /en-int/news/greenfire-resources-seeks-shareholder-approval-for-arrangement-with-strathcona-resources
+    - strong: Greenfire Resources Seeks Shareholder Approval for Arrangement With Strathcona Resources
+  - text: Public Technologies 49 minutes ago
+  - link "Liberty Star Issues $124,627.80 Convertible Note to Monroe Street Capital Partners":
+    - /url: /en-int/news/liberty-star-issues-124-627-80-convertible-note-to-monroe-street-capital
+    - strong: Liberty Star Issues $124,627.80 Convertible Note to Monroe Street Capital Partners
+  - text: Public Technologies 49 minutes ago
+  - link "Nuburu seeks shareholder approval to elect Dario Barisoni, Shawn Taylor as directors":
+    - /url: /en-int/news/nuburu-seeks-shareholder-approval-to-elect-dario-barisoni-shawn-taylor
+    - strong: Nuburu seeks shareholder approval to elect Dario Barisoni, Shawn Taylor as directors
+  - button
+  - text: GlobeNewswire 49 minutes ago
+  - 'link "CTVA Shareholder Notification: Corteva Hit with Securities Fraud Class Action After 24% Drop -- Investors Notified to Contact BFA Law by February 22 Deadline"':
+    - /url: /en-int/news/ctva-shareholder-notification-corteva-hit-with-securities-fraud-class-action
+    - strong: "CTVA Shareholder Notification: Corteva Hit with Securities Fraud Class Action After 24% Drop -- Investors Notified to Contact BFA Law by February 22 Deadline"
+  - button "TSLA -2.1%"
+  - button "TEVA -1.64%"
+  - button "TRI +1.29%"
+  - text: Public Technologies 49 minutes ago
+  - link "Destination XL Board Urges Vote Against Share Issuance for FullBeauty Merger":
+    - /url: /en-int/news/destination-xl-board-urges-vote-against-share-issuance-for-fullbeauty
+    - strong: Destination XL Board Urges Vote Against Share Issuance for FullBeauty Merger
+  - button "QBTS -4.48%"
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - text: Public Technologies 50 minutes ago
+  - link "Destination XL Board Urges Vote Against Share Issuance for FullBeauty Merger":
+    - /url: /en-int/news/destination-xl-board-urges-vote-against-share-issuance-for-fullbeauty
+    - strong: Destination XL Board Urges Vote Against Share Issuance for FullBeauty Merger
+  - button "QBTS -4.48%"
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - button
+  - text: Reuters News 50 minutes ago
+  - link "American Airlines Says Flights To, Through And From Cuba, Venezuela, Jamaica, Mexico May Be Impacted Due To Cuban Airspace Closure":
+    - /url: /en-int/news/american-airlines-says-flights-to-through-and-from-cuba-venezuela
+    - strong: American Airlines Says Flights To, Through And From Cuba, Venezuela, Jamaica, Mexico May Be Impacted Due To Cuban Airspace Closure
+  - button "AAL -1.71%"
+  - text: Public Technologies 51 minutes ago
+  - link "Non-Invasive Monitoring Systems Extends Defender Opportunity Convertible Note Maturity to Feb. 11, 2027":
+    - /url: /en-int/news/non-invasive-monitoring-systems-extends-defender-opportunity-convertible-note-maturity-to
+    - strong: Non-Invasive Monitoring Systems Extends Defender Opportunity Convertible Note Maturity to Feb. 11, 2027
+  - text: Public Technologies 51 minutes ago
+  - link "Radiopharm Theranostics Seeks Shareholder Approval for Share Issuance Underlying Warrants for 6,250,002 ADSs":
+    - /url: /en-int/news/radiopharm-theranostics-seeks-shareholder-approval-for-share-issuance-underlying-warrants
+    - strong: Radiopharm Theranostics Seeks Shareholder Approval for Share Issuance Underlying Warrants for 6,250,002 ADSs
+  - button
+  - text: Reuters News 51 minutes ago
+  - link "Landslide win in Serbia's presidential vote underlines student movement's ascendancy":
+    - /url: /en-int/news/landslide-win-in-serbia-s-presidential-vote-underlines-student-movement-s-ascendancy
+    - strong: Landslide win in Serbia's presidential vote underlines student movement's ascendancy
+  - text: Public Technologies 51 minutes ago
+  - link "Yunnan Jinxun Resources Files HKEX Next-Day Return Disclosing Share Buyback":
+    - /url: /en-int/news/yunnan-jinxun-resources-files-hkex-next-day-return-disclosing-share-buyback
+    - strong: Yunnan Jinxun Resources Files HKEX Next-Day Return Disclosing Share Buyback
+  - text: Public Technologies 51 minutes ago
+  - link "Samudra Cuts Mitra Adiperkasa Stake to 28.091%":
+    - /url: /en-int/news/samudra-cuts-mitra-adiperkasa-stake-to-28-091
+    - strong: Samudra Cuts Mitra Adiperkasa Stake to 28.091%
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - text: Public Technologies 52 minutes ago
+  - link "Yiren Digital publishes update to financial calendar":
+    - /url: /en-int/news/yiren-digital-publishes-update-to-financial-calendar
+    - strong: Yiren Digital publishes update to financial calendar
+  - button "YRD +3.87%"
+  - button
+  - text: Newsfile 52 minutes ago
+  - link "Kaplan Fox Announces the Lead Plaintiff Deadline of January 12, 2027 in the Securities Class Action Against Intel Corporation (INTC)":
+    - /url: /en-int/news/kaplan-fox-announces-the-lead-plaintiff-deadline-of-january-12
+    - strong: Kaplan Fox Announces the Lead Plaintiff Deadline of January 12, 2027 in the Securities Class Action Against Intel Corporation (INTC)
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - button "INTC -2.74%"
+  - button
+  - text: Public Technologies 52 minutes ago
+  - link "CIG Pannónia Faces Potential HUF 1 Million Fine Over Consumer Protection Violations":
+    - /url: /en-int/news/cig-pannonia-faces-potential-huf-1-million-fine-over-consumer
+    - strong: CIG Pannónia Faces Potential HUF 1 Million Fine Over Consumer Protection Violations
+  - button "NVDA -2.63%"
+  - button "MU -3.34%"
+  - button "SOXL -6.63%"
+  - text: Modular Finance 52 minutes ago
+  - 'link "Moreld ASA: Status on share buy-back programme"':
+    - /url: /en-int/news/moreld-asa-status-on-share-buy-back-programme
+    - strong: "Moreld ASA: Status on share buy-back programme"
+  - text: ACCESS Newswire 52 minutes ago
+  - 'link "Behind the Bottle: Calienté Spirits Fest Podcast Now Streaming on Spotify, Sponsored by Fast Moving Consumer Goods, Inc."':
+    - /url: /en-int/news/behind-the-bottle-caliente-spirits-fest-podcast-now-streaming-on
+    - strong: "Behind the Bottle: Calienté Spirits Fest Podcast Now Streaming on Spotify, Sponsored by Fast Moving Consumer Goods, Inc."
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - button "HIMS -2.73%"
+  - text: ACCESS Newswire 52 minutes ago
+  - 'link "Kinross Gold Corporation (KGC) Shareholder Alert: Lead Plaintiff Deadline January 5, 2027 - Contact Levi & Korsinsky for Information"':
+    - /url: /en-int/news/kinross-gold-corporation-kgc-shareholder-alert-lead-plaintiff-deadline-january
+    - strong: "Kinross Gold Corporation (KGC) Shareholder Alert: Lead Plaintiff Deadline January 5, 2027 - Contact Levi & Korsinsky for Information"
+  - button "MINau -1.49%"
+  - button "KGC +0.11%"
+  - button "Gold -1.06%"
+  - button
+  - text: Reuters News 52 minutes ago
+  - link "Global banks focusing tech resources on cyber defenses as AI fuels hacking threats":
+    - /url: /en-int/news/global-banks-focusing-tech-resources-on-cyber-defenses-as-ai-fuels
+    - strong: Global banks focusing tech resources on cyber defenses as AI fuels hacking threats
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - button "BAC -0.61%"
+  - button
+  - text: Reuters News 52 minutes ago
+  - link "As AI raises cyber risks for financial firms, what does it mean for consumers?":
+    - /url: /en-int/news/as-ai-raises-cyber-risks-for-financial-firms-what-does
+    - strong: As AI raises cyber risks for financial firms, what does it mean for consumers?
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - button "BAC -0.61%"
+  - text: Reuters News 52 minutes ago
+  - link "Federal Reserve Events":
+    - /url: /en-int/news/federal-reserve-events
+    - strong: Federal Reserve Events
+  - text: Reuters News 52 minutes ago
+  - 'link "Three factors shaping money markets in 2027: Deborah Cunningham"':
+    - /url: /en-int/news/three-factors-shaping-money-markets-in-2027-deborah-cunningham
+    - strong: "Three factors shaping money markets in 2027: Deborah Cunningham"
+  - button "SPOT -0.55%"
+  - button "EUR/USD -0.17%"
+  - button "GBP/USD -0.02%"
+  - text: GlobeNewswire 52 minutes ago
+  - link "μNVRO Continuous Production Demonstration Campaign Success Confirmed by Independent Laboratory, Final Report Issued":
+    - /url: /en-int/news/mnvro-continuous-production-demonstration-campaign-success-confirmed-by-independent-laboratory
+    - strong: μNVRO Continuous Production Demonstration Campaign Success Confirmed by Independent Laboratory, Final Report Issued
+  - button "Gold -1.06%"
+  - text: GlobeNewswire 52 minutes ago
+  - link "EagleBank Foundation’s Annual Fight Against Cancer Golf Classic Raises Over $533,000":
+    - /url: /en-int/news/eaglebank-foundation-s-annual-fight-against-cancer-golf-classic-raises-over
+    - strong: EagleBank Foundation’s Annual Fight Against Cancer Golf Classic Raises Over $533,000
+  - button "EGBN +1.44%"
+  - text: GlobeNewswire 52 minutes ago
+  - link "Citizens Commission on Human Rights International Demands Global Ban on Electroshock Therapy in 2027":
+    - /url: /en-int/news/citizens-commission-on-human-rights-international-demands-global-ban-on
+    - strong: Citizens Commission on Human Rights International Demands Global Ban on Electroshock Therapy in 2027
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - text: Cision 53 minutes ago
+  - 'link "Correction: Pricer signs agreement with European health retail chain Medi-Market to digitalize more than 400 stores"':
+    - /url: /en-int/news/correction-pricer-signs-agreement-with-european-health-retail-chain-medi-market
+    - strong: "Correction: Pricer signs agreement with European health retail chain Medi-Market to digitalize more than 400 stores"
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - button "CAR +2.14%"
+  - button
+  - button
+  - text: Reuters News 53 minutes ago
+  - link "Masdar Says Al Watania Agri And Emerge Sign 25-Year Solar Power Agreement For Al Jouf Operations":
+    - /url: /en-int/news/masdar-says-al-watania-agri-and-emerge-sign-25-year-solar
+    - strong: Masdar Says Al Watania Agri And Emerge Sign 25-Year Solar Power Agreement For Al Jouf Operations
+  - button
+  - text: Reuters News 53 minutes ago
+  - link "Health X Platform Says Sastasundar To Invest 2 Billion Rupees In Bihar":
+    - /url: /en-int/news/health-x-platform-says-sastasundar-to-invest-2-billion-rupees
+    - strong: Health X Platform Says Sastasundar To Invest 2 Billion Rupees In Bihar
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - text: Public Technologies 53 minutes ago
+  - link "J&T Global Express Files HKEX Return Disclosing Share Buyback":
+    - /url: /en-int/news/j-t-global-express-files-hkex-return-disclosing-share-buyback
+    - strong: J&T Global Express Files HKEX Return Disclosing Share Buyback
+  - button "1519 -1.21%"
+  - text: Newsfile 54 minutes ago
+  - link "Mamlouk Est Strengthens Its International Presence in the Barber Industry with Exclusive WAHL Distributorship in Lebanon":
+    - /url: /en-int/news/mamlouk-est-strengthens-its-international-presence-in-the-barber-industry
+    - strong: Mamlouk Est Strengthens Its International Presence in the Barber Industry with Exclusive WAHL Distributorship in Lebanon
+  - text: Public Technologies 56 minutes ago
+  - link "AK Medical Files Next Day Disclosure Return to HKEX Announcing Share Buyback":
+    - /url: /en-int/news/ak-medical-files-next-day-disclosure-return-to-hkex-announcing
+    - strong: AK Medical Files Next Day Disclosure Return to HKEX Announcing Share Buyback
+  - button "1789 -1.6%"
+  - button
+  - text: Reuters News 57 minutes ago
+  - link "Xiamen Sunrise To Invest In Smart Manufacturing Base Project":
+    - /url: /en-int/news/xiamen-sunrise-to-invest-in-smart-manufacturing-base-project
+    - strong: Xiamen Sunrise To Invest In Smart Manufacturing Base Project
+  - button "QBTS -4.48%"
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - text: Public Technologies 57 minutes ago
+  - link "Ausnutria Dairy Files HKEX Return Disclosing Share Cancellation":
+    - /url: /en-int/news/ausnutria-dairy-files-hkex-return-disclosing-share-cancellation
+    - strong: Ausnutria Dairy Files HKEX Return Disclosing Share Cancellation
+  - text: ACCESS Newswire 57 minutes ago
+  - 'link "Portillo''s Inc (PTLO) Class Action Lawsuit: Levi & Korsinsky Reminds Investors of January 11, 2027 Lead Plaintiff Deadline"':
+    - /url: /en-int/news/portillo-s-inc-ptlo-class-action-lawsuit-levi-korsinsky-reminds
+    - strong: "Portillo's Inc (PTLO) Class Action Lawsuit: Levi & Korsinsky Reminds Investors of January 11, 2027 Lead Plaintiff Deadline"
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - button "PTLO +0.19%"
+  - button
+  - text: ACCESS Newswire 57 minutes ago
+  - 'link "ALHC DEADLINE: Levi & Korsinsky Reminds Alignment Healthcare, Inc. Investors of Upcoming Securities Class Action Deadline"':
+    - /url: /en-int/news/alhc-deadline-levi-korsinsky-reminds-alignment-healthcare-inc-investors
+    - strong: "ALHC DEADLINE: Levi & Korsinsky Reminds Alignment Healthcare, Inc. Investors of Upcoming Securities Class Action Deadline"
+  - button "ALHC +1.14%"
+  - text: Public Technologies 58 minutes ago
+  - link "Hang Yick Holdings Files List of Directors and Board Committee Members":
+    - /url: /en-int/news/hang-yick-holdings-files-list-of-directors-and-board-committee
+    - strong: Hang Yick Holdings Files List of Directors and Board Committee Members
+  - button
+  - text: Reuters News 59 minutes ago
+  - link "Spain's Air Europa maintains flights to Cuba for now":
+    - /url: /en-int/news/spain-s-air-europa-maintains-flights-to-cuba-for-now
+    - strong: Spain's Air Europa maintains flights to Cuba for now
+  - text: Public Technologies 59 minutes ago
+  - link "Deewin Tianxia Files Next-Day Disclosure Return to HKEX Announcing Share Buyback":
+    - /url: /en-int/news/deewin-tianxia-files-next-day-disclosure-return-to-hkex-announcing-share
+    - strong: Deewin Tianxia Files Next-Day Disclosure Return to HKEX Announcing Share Buyback
+  - button
+  - text: Reuters News 60 minutes ago
+  - link "Cricket-England call up Leach for third test in Cape Town":
+    - /url: /en-int/news/cricket-england-call-up-leach-for-third-test-in-cape-town
+    - strong: Cricket-England call up Leach for third test in Cape Town
+  - button
+  - text: Public Technologies an hour ago
+  - link "XRP, Solana ETFs lead 2026 crypto fund flows, Bitrue analysis finds":
+    - /url: /en-int/news/xrp-solana-etfs-lead-2026-crypto-fund-flows-bitrue-analysis
+    - strong: XRP, Solana ETFs lead 2026 crypto fund flows, Bitrue analysis finds
+  - button "GME -0.59%"
+  - button "MSFT -0.65%"
+  - button "ORCL -2.81%"
+  - text: Public Technologies an hour ago
+  - link "Wahana Ottomitra Multiartha Holds Extraordinary Shareholders Meeting":
+    - /url: /en-int/news/wahana-ottomitra-multiartha-holds-extraordinary-shareholders-meeting
+    - strong: Wahana Ottomitra Multiartha Holds Extraordinary Shareholders Meeting
+  - button
+  - text: Public Technologies an hour ago
+  - link "Hang Yick Holdings Independent Director Chan Chun Wing Resigns":
+    - /url: /en-int/news/hang-yick-holdings-independent-director-chan-chun-wing-resigns
+    - strong: Hang Yick Holdings Independent Director Chan Chun Wing Resigns
+  - button
+  - text: Reuters News an hour ago
+  - link "US STOCKS-US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite":
+    - /url: /en-int/news/us-stocks-us-stock-futures-fall-as-cuba-strikes-looming-chip
+    - strong: US STOCKS-US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite
+  - button "NVDA -2.63%"
+  - button "MU -3.34%"
+  - button "MSFT -0.65%"
+  - text: Public Technologies an hour ago
+  - link "Eacon Group Discloses Share Repurchase in HKEX Next Day Return":
+    - /url: /en-int/news/eacon-group-discloses-share-repurchase-in-hkex-next-day-return
+    - strong: Eacon Group Discloses Share Repurchase in HKEX Next Day Return
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - button
+  - text: Public Technologies an hour ago
+  - link "Wahana Ottomitra Multiartha Names Paulus Cholot Janala President Director, Subject to Regulatory Approval":
+    - /url: /en-int/news/wahana-ottomitra-multiartha-names-paulus-cholot-janala-president-director-subject
+    - strong: Wahana Ottomitra Multiartha Names Paulus Cholot Janala President Director, Subject to Regulatory Approval
+  - button
+  - text: Reuters News an hour ago
+  - link "China Vanke says it is actively studying comprehensive solution for onshore bonds":
+    - /url: /en-int/news/china-vanke-says-it-is-actively-studying-comprehensive-solution-for
+    - strong: China Vanke says it is actively studying comprehensive solution for onshore bonds
+  - button "2202 -6.25%"
+  - text: Reuters News an hour ago
+  - link "Deals of the day-Mergers and acquisitions":
+    - /url: /en-int/news/deals-of-the-day-mergers-and-acquisitions
+    - strong: Deals of the day-Mergers and acquisitions
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - button "8316 -0.76%"
+  - text: Reuters News an hour ago
+  - link "Lufthansa Group suspends Havana overflights after US strikes":
+    - /url: /en-int/news/lufthansa-group-suspends-havana-overflights-after-us-strikes
+    - strong: Lufthansa Group suspends Havana overflights after US strikes
+  - button "LHA -0.39%"
+  - button
+  - text: Public Technologies an hour ago
+  - link "Wahana Ottomitra Multiartha Names Paulus Cholot Janala President Director":
+    - /url: /en-int/news/wahana-ottomitra-multiartha-names-paulus-cholot-janala-president-director
+    - strong: Wahana Ottomitra Multiartha Names Paulus Cholot Janala President Director
+  - text: Public Technologies an hour ago
+  - link "Asuransi Dayin Mitra Must Convert Paper Shares to Electronic Form by May 2030 Under OJK Rule":
+    - /url: /en-int/news/asuransi-dayin-mitra-must-convert-paper-shares-to-electronic-form
+    - strong: Asuransi Dayin Mitra Must Convert Paper Shares to Electronic Form by May 2030 Under OJK Rule
+  - button "NVDA -2.63%"
+  - button "MU -3.34%"
+  - button "SOXL -6.63%"
+  - button
+  - text: Reuters News an hour ago
+  - link "Cameroon detains rap concert organizers after crowd crush kills 21":
+    - /url: /en-int/news/cameroon-detains-rap-concert-organizers-after-crowd-crush-kills-21
+    - strong: Cameroon detains rap concert organizers after crowd crush kills 21
+  - button
+  - text: Public Technologies an hour ago
+  - link "H2G Green Names Anson Tan Group CEO, Effective Feb. 16, 2027":
+    - /url: /en-int/news/h2g-green-names-anson-tan-group-ceo-effective-feb-16
+    - strong: H2G Green Names Anson Tan Group CEO, Effective Feb. 16, 2027
+  - button "RKLB -2.96%"
+  - button "QBTS -4.48%"
+  - button "HIMS -2.73%"
+  - text: Modular Finance an hour ago
+  - 'link "Enento Group: Tuomas Ropponen appointed to Enento Group’s Executive Management Team as Chief Technology Officer"':
+    - /url: /en-int/news/enento-group-tuomas-ropponen-appointed-to-enento-group-s-executive-management
+    - strong: "Enento Group: Tuomas Ropponen appointed to Enento Group’s Executive Management Team as Chief Technology Officer"
+  - text: Newsfile an hour ago
+  - link "Dr. Carlo Bartoli Scholarship for Medical Students Announces National Grant Program to Support Innovation in U.S. Medical Education":
+    - /url: /en-int/news/dr-carlo-bartoli-scholarship-for-medical-students-announces-national-grant
+    - strong: Dr. Carlo Bartoli Scholarship for Medical Students Announces National Grant Program to Support Innovation in U.S. Medical Education
+  - text: Public Technologies an hour ago
+  - link "Basic Semiconductor Files HKEX Next-Day Disclosure Return Announcing Share Buyback":
+    - /url: /en-int/news/basic-semiconductor-files-hkex-next-day-disclosure-return-announcing-share-buyback
+    - strong: Basic Semiconductor Files HKEX Next-Day Disclosure Return Announcing Share Buyback
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - button
+  - text: Reuters News an hour ago
+  - link "Air China says its most recent Cuba flight was completed before US strikes":
+    - /url: /en-int/news/air-china-says-its-most-recent-cuba-flight-was-completed
+    - strong: Air China says its most recent Cuba flight was completed before US strikes
+  - button "0753 -2.27%"
+  - button
+  - text: Reuters News an hour ago
+  - link "Plane thought to be carrying Russian man accused by West of spying lands in Moscow":
+    - /url: /en-int/news/plane-thought-to-be-carrying-russian-man-accused-by-west-of
+    - strong: Plane thought to be carrying Russian man accused by West of spying lands in Moscow
+  - text: Public Technologies an hour ago
+  - link "ASL Files List of Directors and Board Committee Roles":
+    - /url: /en-int/news/asl-files-list-of-directors-and-board-committee-roles
+    - strong: ASL Files List of Directors and Board Committee Roles
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - text: Public Technologies an hour ago
+  - link "Guangzhou Innogen Files HKEX Next Day Disclosure Return Announcing Share Buyback":
+    - /url: /en-int/news/guangzhou-innogen-files-hkex-next-day-disclosure-return-announcing-share
+    - strong: Guangzhou Innogen Files HKEX Next Day Disclosure Return Announcing Share Buyback
+  - button "2591 -9.68%"
+  - text: Public Technologies an hour ago
+  - link "YOC Publishes Update to Financial Calendar":
+    - /url: /en-int/news/yoc-publishes-update-to-financial-calendar
+    - strong: YOC Publishes Update to Financial Calendar
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - text: Public Technologies an hour ago
+  - link "Dellia Group Publishes Update to Financial Calendar":
+    - /url: /en-int/news/dellia-group-publishes-update-to-financial-calendar
+    - strong: Dellia Group Publishes Update to Financial Calendar
+  - text: Reuters News an hour ago
+  - link "Gold miners fall as bullion prices slip on firm dollar, Fed rate hike bets":
+    - /url: /en-int/news/gold-miners-fall-as-bullion-prices-slip-on-firm-dollar
+    - strong: Gold miners fall as bullion prices slip on firm dollar, Fed rate hike bets
+  - button "AEM +0.69%"
+  - button "MINau -1.49%"
+  - button "NEM +0.57%"
+  - text: Public Technologies an hour ago
+  - link "Baidu Reports Share Buyback in HKEX Next Day Disclosure Return":
+    - /url: /en-int/news/baidu-reports-share-buyback-in-hkex-next-day-disclosure-return
+    - strong: Baidu Reports Share Buyback in HKEX Next Day Disclosure Return
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - button "BIDU -2.84%"
+  - text: Public Technologies an hour ago
+  - link "Anhui Conch Cement Files HKEX Next-Day Disclosure Return Announcing Share Buyback":
+    - /url: /en-int/news/anhui-conch-cement-files-hkex-next-day-disclosure-return-announcing-share
+    - strong: Anhui Conch Cement Files HKEX Next-Day Disclosure Return Announcing Share Buyback
+  - button "0914 -0.56%"
+  - text: Public Technologies an hour ago
+  - link "Tsaker New Energy Files HKEX Next-Day Return Disclosing Share Buyback for Cancellation":
+    - /url: /en-int/news/tsaker-new-energy-files-hkex-next-day-return-disclosing-share-buyback
+    - strong: Tsaker New Energy Files HKEX Next-Day Return Disclosing Share Buyback for Cancellation
+  - text: Public Technologies an hour ago
+  - link "Dmall Files Next-Day Disclosure Return With HKEX Announcing Share Repurchase":
+    - /url: /en-int/news/dmall-files-next-day-disclosure-return-with-hkex-announcing-share-repurchase
+    - strong: Dmall Files Next-Day Disclosure Return With HKEX Announcing Share Repurchase
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - button "2586 +0.78%"
+  - button
+  - text: Reuters News an hour ago
+  - link "Presidents of Finland, Ukraine discuss Russian cruise missile incident":
+    - /url: /en-int/news/presidents-of-finland-ukraine-discuss-russian-cruise-missile-incident
+    - strong: Presidents of Finland, Ukraine discuss Russian cruise missile incident
+  - text: Oslo Stock Exchange an hour ago
+  - link "Financial calendar":
+    - /url: /en-int/news/financial-calendar
+    - strong: Financial calendar
+  - button
+  - text: Reuters News an hour ago
+  - link "American Airlines Says All 24 Flights To And From Cuba Have Been Canceled Monday - CNBC":
+    - /url: /en-int/news/american-airlines-says-all-24-flights-to-and-from-cuba
+    - strong: American Airlines Says All 24 Flights To And From Cuba Have Been Canceled Monday - CNBC
+  - button "AAL -1.71%"
+  - button
+  - text: Reuters News an hour ago
+  - link "Cuba condemns US attack as unjustified aggression, violation of international law":
+    - /url: /en-int/news/cuba-condemns-us-attack-as-unjustified-aggression-violation-of-international
+    - strong: Cuba condemns US attack as unjustified aggression, violation of international law
+  - text: Public Technologies an hour ago
+  - link "Procurement AI delivers greater value in productivity than cost savings, JAGGAER says":
+    - /url: /en-int/news/procurement-ai-delivers-greater-value-in-productivity-than-cost-savings
+    - strong: Procurement AI delivers greater value in productivity than cost savings, JAGGAER says
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - text: Public Technologies an hour ago
+  - link "Fortress Real Estate Announces Interest Payments Due January 15 and 22, 2027":
+    - /url: /en-int/news/fortress-real-estate-announces-interest-payments-due-january-15-and
+    - strong: Fortress Real Estate Announces Interest Payments Due January 15 and 22, 2027
+  - text: GlobeNewswire an hour ago
+  - 'link "DOX Shareholder Notification: Amdocs Faces Securities Fraud Investigation After 30% Drop -- Investors Notified to Contact BFA Law"':
+    - /url: /en-int/news/dox-shareholder-notification-amdocs-faces-securities-fraud-investigation-after-30
+    - strong: "DOX Shareholder Notification: Amdocs Faces Securities Fraud Investigation After 30% Drop -- Investors Notified to Contact BFA Law"
+  - button "TSLA -2.1%"
+  - button "MSTR -4.01%"
+  - button "GME -0.59%"
+  - button
+  - text: Reuters News an hour ago
+  - link "Sundaram Clayton Gets SEBI Notice Of Settlement On Company Secretary Arrangement":
+    - /url: /en-int/news/sundaram-clayton-gets-sebi-notice-of-settlement-on-company-secretary
+    - strong: Sundaram Clayton Gets SEBI Notice Of Settlement On Company Secretary Arrangement
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - text: Public Technologies an hour ago
+  - link "Guangdong Tianyu Semiconductor Discloses Share Buyback in HKEX Next Day Return":
+    - /url: /en-int/news/guangdong-tianyu-semiconductor-discloses-share-buyback-in-hkex-next-day
+    - strong: Guangdong Tianyu Semiconductor Discloses Share Buyback in HKEX Next Day Return
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - button
+  - text: Public Technologies an hour ago
+  - link "ASL Independent Non-Executive Director Huang Chenhong Resigns":
+    - /url: /en-int/news/asl-independent-non-executive-director-huang-chenhong-resigns
+    - strong: ASL Independent Non-Executive Director Huang Chenhong Resigns
+  - button "MSTR -4.01%"
+  - button "GME -0.59%"
+  - button "COIN -2.29%"
+  - button
+  - button
+  - text: Reuters News an hour ago
+  - link "Rainbow Tours November Sales Revenue At 283.0 Million Zlotys":
+    - /url: /en-int/news/rainbow-tours-november-sales-revenue-at-283-0-million-zlotys
+    - strong: Rainbow Tours November Sales Revenue At 283.0 Million Zlotys
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - button "RBW +1.36%"
+  - text: Newsfile an hour ago
+  - link "Kaplan Fox Advises Investors of Kinross Gold Corporation (KGC) of an Upcoming Securities Class Action Deadline on January 5, 2027":
+    - /url: /en-int/news/kaplan-fox-advises-investors-of-kinross-gold-corporation-kgc-of
+    - strong: Kaplan Fox Advises Investors of Kinross Gold Corporation (KGC) of an Upcoming Securities Class Action Deadline on January 5, 2027
+  - button "BAC -0.61%"
+  - button "ALVd -0.14%"
+  - button "MINau -1.49%"
+  - button
+  - text: ACCESS Newswire an hour ago
+  - link "Class Action Filed Against ServiceNow, Inc. (NOW) Alleging Securities Law Violations - Contact Levi & Korsinsky":
+    - /url: /en-int/news/class-action-filed-against-servicenow-inc-now-alleging-securities-law
+    - strong: Class Action Filed Against ServiceNow, Inc. (NOW) Alleging Securities Law Violations - Contact Levi & Korsinsky
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - button "NOW -1.32%"
+  - text: GlobeNewswire an hour ago
+  - 'link "CDNL Shareholder Notification: Cardinal Infrastructure Faces Securities Investigation After 62% Drop -- Investors Notified to Contact BFA Law"':
+    - /url: /en-int/news/cdnl-shareholder-notification-cardinal-infrastructure-faces-securities-investigation-after-62
+    - strong: "CDNL Shareholder Notification: Cardinal Infrastructure Faces Securities Investigation After 62% Drop -- Investors Notified to Contact BFA Law"
+  - button "TSLA -2.1%"
+  - button "TEVA -1.64%"
+  - button "TRI +1.29%"
+  - text: 1Info an hour ago
+  - link "UNIDATA S.p.A. - Unidata S.p.A. - Communication of Purchase of Treasury Shares <UD.MI>":
+    - /url: /en-int/news/unidata-s-p-a-unidata-s-p-a-communication-of-purchase-of
+    - strong: UNIDATA S.p.A. - Unidata S.p.A. - Communication of Purchase of Treasury Shares <UD.MI>
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - text: Public Technologies an hour ago
+  - link "Harta Djaya Karya Announces Extraordinary Shareholders Meeting":
+    - /url: /en-int/news/harta-djaya-karya-announces-extraordinary-shareholders-meeting
+    - strong: Harta Djaya Karya Announces Extraordinary Shareholders Meeting
+  - text: Public Technologies an hour ago
+  - link "Daedong Subsidiary Daedong Mobility Defaults on KRW 31.8 Million in Promissory Notes":
+    - /url: /en-int/news/daedong-subsidiary-daedong-mobility-defaults-on-krw-31-8-million-in
+    - strong: Daedong Subsidiary Daedong Mobility Defaults on KRW 31.8 Million in Promissory Notes
+  - text: GlobeNewswire an hour ago
+  - 'link "CACC Shareholder Notification: Credit Acceptance Faces Board Investigation After $700 Million Settlement with AGs -- Shareholders Notified to Contact BFA Law"':
+    - /url: /en-int/news/cacc-shareholder-notification-credit-acceptance-faces-board-investigation-after-700
+    - strong: "CACC Shareholder Notification: Credit Acceptance Faces Board Investigation After $700 Million Settlement with AGs -- Shareholders Notified to Contact BFA Law"
+  - button "TSLA -2.1%"
+  - button "TEVA -1.64%"
+  - button "TRI +1.29%"
+  - text: Public Technologies an hour ago
+  - link "Bama Tea Files HKEX Next-Day Disclosure Return Announcing Share Buyback":
+    - /url: /en-int/news/bama-tea-files-hkex-next-day-disclosure-return-announcing-share-buyback
+    - strong: Bama Tea Files HKEX Next-Day Disclosure Return Announcing Share Buyback
+  - text: Public Technologies an hour ago
+  - link "Court Rejects Bid to Suspend Korea Zinc Directors' Duties":
+    - /url: /en-int/news/court-rejects-bid-to-suspend-korea-zinc-directors-duties
+    - strong: Court Rejects Bid to Suspend Korea Zinc Directors' Duties
+  - text: GlobeNewswire an hour ago
+  - 'link "NOW Shareholder Notification: ServiceNow Hit with Securities Fraud Class Action After 27% Drop -- Investors Notified to Contact BFA Law by February 9 Deadline"':
+    - /url: /en-int/news/now-shareholder-notification-servicenow-hit-with-securities-fraud-class-action
+    - strong: "NOW Shareholder Notification: ServiceNow Hit with Securities Fraud Class Action After 27% Drop -- Investors Notified to Contact BFA Law by February 9 Deadline"
+  - button "TSLA -2.1%"
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - text: GlobeNewswire an hour ago
+  - 'link "OFRM Shareholder Notification: Once Upon a Farm Faces Securities Investigation After 37% Drop -- Investors Notified to Contact BFA Law"':
+    - /url: /en-int/news/ofrm-shareholder-notification-once-upon-a-farm-faces-securities-investigation
+    - strong: "OFRM Shareholder Notification: Once Upon a Farm Faces Securities Investigation After 37% Drop -- Investors Notified to Contact BFA Law"
+  - button "TSLA -2.1%"
+  - button "TEVA -1.64%"
+  - button "TRI +1.29%"
+  - text: GlobeNewswire an hour ago
+  - 'link "KGC Shareholder Notification: Kinross Gold Hit with Securities Fraud Class Action After 11% Drop -- Investors Notified to Contact BFA Law by January 5 Deadline"':
+    - /url: /en-int/news/kgc-shareholder-notification-kinross-gold-hit-with-securities-fraud-class
+    - strong: "KGC Shareholder Notification: Kinross Gold Hit with Securities Fraud Class Action After 11% Drop -- Investors Notified to Contact BFA Law by January 5 Deadline"
+  - button "TSLA -2.1%"
+  - button "TEVA -1.64%"
+  - button "MINau -1.49%"
+  - text: GlobeNewswire an hour ago
+  - 'link "MDLN Shareholder Notification: Medline Hit with Securities Fraud Class Action After 13% Drop -- Investors Notified to Contact BFA Law by January 25 Deadline"':
+    - /url: /en-int/news/mdln-shareholder-notification-medline-hit-with-securities-fraud-class-action
+    - strong: "MDLN Shareholder Notification: Medline Hit with Securities Fraud Class Action After 13% Drop -- Investors Notified to Contact BFA Law by January 25 Deadline"
+  - button "TSLA -2.1%"
+  - button "TEVA -1.64%"
+  - button "TRI +1.29%"
+  - text: GlobeNewswire an hour ago
+  - 'link "FUN Shareholder Notification: Six Flags Faces Securities Fraud Investigation After 14% Drop -- Investors Notified to Contact BFA Law"':
+    - /url: /en-int/news/fun-shareholder-notification-six-flags-faces-securities-fraud-investigation-after
+    - strong: "FUN Shareholder Notification: Six Flags Faces Securities Fraud Investigation After 14% Drop -- Investors Notified to Contact BFA Law"
+  - button "TSLA -2.1%"
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - text: GlobeNewswire an hour ago
+  - 'link "LIND Shareholder Notification: Lindblad Expeditions Faces Investigation into $41.00 per Share Merger -- Shareholders Notified to Contact BFA Law about Board’s Fiduciary Duties"':
+    - /url: /en-int/news/lind-shareholder-notification-lindblad-expeditions-faces-investigation-into-41-00-per
+    - strong: "LIND Shareholder Notification: Lindblad Expeditions Faces Investigation into $41.00 per Share Merger -- Shareholders Notified to Contact BFA Law about Board’s Fiduciary Duties"
+  - button "TSLA -2.1%"
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - text: GlobeNewswire an hour ago
+  - 'link "GOF Shareholder Notification: Guggenheim Strategic Hit with Securities Fraud Class Action After 6% Drop -- Investors Notified to Contact BFA Law by January 25 Deadline"':
+    - /url: /en-int/news/gof-shareholder-notification-guggenheim-strategic-hit-with-securities-fraud-class
+    - strong: "GOF Shareholder Notification: Guggenheim Strategic Hit with Securities Fraud Class Action After 6% Drop -- Investors Notified to Contact BFA Law by January 25 Deadline"
+  - button "TSLA -2.1%"
+  - button "MSFT -0.65%"
+  - button "ORCL -2.81%"
+  - button
+  - text: GlobeNewswire an hour ago
+  - 'link "PTLO Shareholder Notification: Portillo’s Hit with Securities Fraud Class Action After 23% Drop -- Investors Notified to Contact BFA Law by January 11 Deadline"':
+    - /url: /en-int/news/ptlo-shareholder-notification-portillo-s-hit-with-securities-fraud-class-action
+    - strong: "PTLO Shareholder Notification: Portillo’s Hit with Securities Fraud Class Action After 23% Drop -- Investors Notified to Contact BFA Law by January 11 Deadline"
+  - button "TSLA -2.1%"
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - text: GlobeNewswire an hour ago
+  - 'link "IVA Shareholder Notification: Inventiva S.A. Faces Securities Investigation After 83% Drop -- Investors Notified to Contact BFA Law"':
+    - /url: /en-int/news/iva-shareholder-notification-inventiva-s-a-faces-securities-investigation-after-83
+    - strong: "IVA Shareholder Notification: Inventiva S.A. Faces Securities Investigation After 83% Drop -- Investors Notified to Contact BFA Law"
+  - button "TSLA -2.1%"
+  - button "TEVA -1.64%"
+  - button "TRI +1.29%"
+  - text: GlobeNewswire an hour ago
+  - 'link "ALHC Shareholder Notification: Alignment Healthcare Faces Securities Fraud Investigation After 16% Drop -- Investors Notified to Contact BFA Law"':
+    - /url: /en-int/news/alhc-shareholder-notification-alignment-healthcare-faces-securities-fraud-investigation-after
+    - strong: "ALHC Shareholder Notification: Alignment Healthcare Faces Securities Fraud Investigation After 16% Drop -- Investors Notified to Contact BFA Law"
+  - button "TSLA -2.1%"
+  - button "TEVA -1.64%"
+  - button "ALHC +1.14%"
+  - text: Public Technologies an hour ago
+  - link "Xingfa Aluminium Files Next Day Disclosure Return With HKEX Announcing Share Buyback":
+    - /url: /en-int/news/xingfa-aluminium-files-next-day-disclosure-return-with-hkex-announcing
+    - strong: Xingfa Aluminium Files Next Day Disclosure Return With HKEX Announcing Share Buyback
+  - text: Public Technologies an hour ago
+  - link "YOC Publishes Update to Financial Calendar":
+    - /url: /en-int/news/yoc-publishes-update-to-financial-calendar
+    - strong: YOC Publishes Update to Financial Calendar
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - text: Public Technologies an hour ago
+  - link "Paragon Karya Perkasa completes acquisition of 50.99% stake in Deli Pratama Angkutan Laut":
+    - /url: /en-int/news/paragon-karya-perkasa-completes-acquisition-of-50-99-stake-in-deli
+    - strong: Paragon Karya Perkasa completes acquisition of 50.99% stake in Deli Pratama Angkutan Laut
+  - button
+  - text: Reuters News an hour ago
+  - link "Cricket-Bedingham ton puts South Africa 180 runs ahead of England":
+    - /url: /en-int/news/cricket-bedingham-ton-puts-south-africa-180-runs-ahead-of-england
+    - strong: Cricket-Bedingham ton puts South Africa 180 runs ahead of England
+  - text: JCN Newswire an hour ago
+  - link "JCB Signs MOU with Google Cloud to Explore Collaboration in Agentic AI and Agentic Commerce":
+    - /url: /en-int/news/jcb-signs-mou-with-google-cloud-to-explore-collaboration-in
+    - strong: JCB Signs MOU with Google Cloud to Explore Collaboration in Agentic AI and Agentic Commerce
+  - button "GME -0.59%"
+  - button "GOOGL -1.88%"
+  - button "AMZN -0.88%"
+  - text: Public Technologies an hour ago
+  - link "Greentown Service Files Next-Day Disclosure Return With HKEX on Share Buyback":
+    - /url: /en-int/news/greentown-service-files-next-day-disclosure-return-with-hkex-on-share
+    - strong: Greentown Service Files Next-Day Disclosure Return With HKEX on Share Buyback
+  - button "2869 -2.02%"
+  - text: GlobeNewswire an hour ago
+  - 'link "AUR Shareholder Notification: Aurora Faces Securities Fraud Investigation After 13% Drop -- Investors Notified to Contact BFA Law"':
+    - /url: /en-int/news/aur-shareholder-notification-aurora-faces-securities-fraud-investigation-after-13
+    - strong: "AUR Shareholder Notification: Aurora Faces Securities Fraud Investigation After 13% Drop -- Investors Notified to Contact BFA Law"
+  - button "TSLA -2.1%"
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - button
+  - text: Reuters News an hour ago
+  - link "Palm rises for third session on festive demand, lower stock outlook":
+    - /url: /en-int/news/palm-rises-for-third-session-on-festive-demand-lower-stock
+    - strong: Palm rises for third session on festive demand, lower stock outlook
+  - button "Soybean -1.4%"
+  - button "Soybean Oil +0.46%"
+  - text: ACCESS Newswire an hour ago
+  - 'link "Securities Lawsuit Alert: Fervo Energy Company (FRVO) Investors May Contact Levi & Korsinsky Regarding Lead Plaintiff Deadline January 19, 2027"':
+    - /url: /en-int/news/securities-lawsuit-alert-fervo-energy-company-frvo-investors-may-contact
+    - strong: "Securities Lawsuit Alert: Fervo Energy Company (FRVO) Investors May Contact Levi & Korsinsky Regarding Lead Plaintiff Deadline January 19, 2027"
+  - text: ACCESS Newswire an hour ago
+  - link "Levi & Korsinsky Notifies Innodata Inc. (INOD) Shareholders of Class Action Lawsuit and February 1, 2027 Lead Plaintiff Deadline":
+    - /url: /en-int/news/levi-korsinsky-notifies-innodata-inc-inod-shareholders-of-class
+    - strong: Levi & Korsinsky Notifies Innodata Inc. (INOD) Shareholders of Class Action Lawsuit and February 1, 2027 Lead Plaintiff Deadline
+  - button "MSTR -4.01%"
+  - button "GME -0.59%"
+  - button "COIN -2.29%"
+  - text: ACCESS Newswire an hour ago
+  - 'link "Securities Lawsuit Alert: Alignment Healthcare, Inc. (ALHC) - Contact Levi & Korsinsky for Information About Lead Plaintiff Deadline February 19, 2027"':
+    - /url: /en-int/news/securities-lawsuit-alert-alignment-healthcare-inc-alhc-contact-levi
+    - strong: "Securities Lawsuit Alert: Alignment Healthcare, Inc. (ALHC) - Contact Levi & Korsinsky for Information About Lead Plaintiff Deadline February 19, 2027"
+  - button "ALHC +1.14%"
+  - text: Public Technologies an hour ago
+  - link "CMBC Capital Files HKEX Next Day Disclosure Return on Share Buyback for Cancellation":
+    - /url: /en-int/news/cmbc-capital-files-hkex-next-day-disclosure-return-on-share
+    - strong: CMBC Capital Files HKEX Next Day Disclosure Return on Share Buyback for Cancellation
+  - button "1988 -0.63%"
+  - text: Public Technologies an hour ago
+  - link "JF Wealth Files Next-Day Disclosure Return to HKEX Announcing Share Buyback":
+    - /url: /en-int/news/jf-wealth-files-next-day-disclosure-return-to-hkex-announcing-share
+    - strong: JF Wealth Files Next-Day Disclosure Return to HKEX Announcing Share Buyback
+  - button "GME -0.59%"
+  - button "AMZN -0.88%"
+  - button "9636 -0.92%"
+  - text: Reuters News an hour ago
+  - link "CEE MARKETS-Zloty in lead as FX steady in end-of-year trading":
+    - /url: /en-int/news/cee-markets-zloty-in-lead-as-fx-steady-in-end-of-year-trading
+    - strong: CEE MARKETS-Zloty in lead as FX steady in end-of-year trading
+  - button "EUR/HUF +0.15%"
+  - button "EUR/PLN +0.45%"
+  - button "EUR/CZK +0.27%"
+  - button
+  - text: Reuters News an hour ago
+  - link "Lufthansa suspends Havana overflights, Funke reports":
+    - /url: /en-int/news/lufthansa-suspends-havana-overflights-funke-reports
+    - strong: Lufthansa suspends Havana overflights, Funke reports
+  - button "LHA -0.39%"
+  - button
+  - text: Reuters News an hour ago
+  - link "Sayaji Hotels Enters Hotel Management Agreement For Property In Patna, Bihar":
+    - /url: /en-int/news/sayaji-hotels-enters-hotel-management-agreement-for-property-in-patna
+    - strong: Sayaji Hotels Enters Hotel Management Agreement For Property In Patna, Bihar
+  - button "HIMS -2.73%"
+  - button "IBRX 0.00%"
+  - strong: Market movers
+  - text: Tracking the stocks, indices, and assets making major moves.
+  - button "Most traded markets" [disabled]
+  - button "Top risers" [disabled]
+  - button "Top fallers" [disabled]
+  - button "Most volatile" [disabled]
+  - text: Share prices are indicative and may differ from live market prices.
+- heading "Market Analysis" [level=2]
+- paragraph: Expert insights and commentary on what’s driving the markets.
+- tablist:
+  - tab "Capital.com"
+- link "View all":
+  - /url: /en-int/analysis
+- tabpanel:
+  - button "Capital.com Analysts":
+    - heading "Capital.com Analysts" [level=3]
+  - text: Get regular commentary on key markets from our experts
+  - link "Daniela Hathorn":
+    - /url: analysis/daniela-hathorn
+  - link "Kyle Rodda Kyle Rodda is a Senior Financial Market Analyst at Capital.com and a prominent Australian market commentator. As a market commentator, Kyle contributes to local and international media; he has covered financial markets for ausbiz TV, IG Group and Capital.com – focusing on indices, commodities and FX markets through the lens of macroeconomics and central bank policy. Based in Australia, Kyle produces daily market commentary for Capital.com's global audience.":
+    - /url: analysis/kyle-rodda
+    - text: Kyle Rodda
+    - paragraph: Kyle Rodda is a Senior Financial Market Analyst at Capital.com and a prominent Australian market commentator.
+    - paragraph: As a market commentator, Kyle contributes to local and international media; he has covered financial markets for ausbiz TV, IG Group and Capital.com – focusing on indices, commodities and FX markets through the lens of macroeconomics and central bank policy.
+    - paragraph: Based in Australia, Kyle produces daily market commentary for Capital.com's global audience.
+  - link "Dan Mitchell Dan is an experienced financial writer and market commentator with a background in digital assets and cryptocurrency markets. Blending macro fundamentals with technical chart work, he distils market developments into practical commentary for retail traders.":
+    - /url: analysis/daniel-mitchell
+    - text: Dan Mitchell
+    - paragraph: Dan is an experienced financial writer and market commentator with a background in digital assets and cryptocurrency markets. Blending macro fundamentals with technical chart work, he distils market developments into practical commentary for retail traders.
+  - link "Monte Safieddine":
+    - /url: analysis/monte-safieddine
+  - link "Capital.com logo":
+    - /url: /en-int/press/investment-dealer-registration-and-ciro-membership-in-canada
+    - img "Capital.com logo"
+  - text: Capital.com 13:08 (UTC), 21 December 2026
+  - link "Global Fintech Group Capital.com Receives Investment Dealer Registration and CIRO Membership in Canada":
+    - /url: /en-int/press/investment-dealer-registration-and-ciro-membership-in-canada
+  - text: Registration puts Capital Com Canada Inc. under the rules that govern Canada's investment dealers, with prospectus exemptions in place for CFDs.
+  - link "Green candlestick price chart with a rising trend on a dark teal grid, blurred in the foreground with price labels":
+    - /url: /en-int/analysis/michael-kramer-what-are-financial-conditions-and-why-do-they-matter
+    - img "Green candlestick price chart with a rising trend on a dark teal grid, blurred in the foreground with price labels"
+  - text: Capital.com 12:37 (UTC), 8 December 2026
+  - 'link "Michael Kramer: What Are Financial Conditions, and Why Do They Matter?"':
+    - /url: /en-int/analysis/michael-kramer-what-are-financial-conditions-and-why-do-they-matter
+  - text: Central banks implement monetary policy mainly by adjusting interest rates. Financial markets can react quickly to, or in anticipation of, a change in the overnight rate. That reaction can change financial conditions well before the policy’s effects work through the economy.
+  - link:
+    - /url: /en-int/analysis/vertiv-keeps-showing-sales-growth-of-61-but-shares-are-down-more-than-50-since-may
+  - text: Vitor Madeira 17:24 (UTC), 28 November 2026
+  - link "Vertiv keeps showing sales growth of 61%, but shares are down more than 50% since May":
+    - /url: /en-int/analysis/vertiv-keeps-showing-sales-growth-of-61-but-shares-are-down-more-than-50-since-may
+  - text: "Vertiv (VRT) Q3 2026 results explained: 61% sales growth, higher 2026 guidance, dividend up 60%, valuation vs peers, key risks and technical analysis."
+  - link:
+    - /url: /en-int/analysis/nvidia-fiscal-q3-2027-earnings-review
+  - text: Capital.com 10:50 (UTC), 26 November 2026
+  - 'link "Michael Kramer: Nvidia’s Fiscal Third Quarter 2027 Earnings Review"':
+    - /url: /en-int/analysis/nvidia-fiscal-q3-2027-earnings-review
+  - text: Nvidia reported fiscal third-quarter results on 17 November 2026, which showed revenue up 103% to $115.8 billion versus analysts’ estimates of $109.1 billion, according to LSEG data.
+  - button "NVDA -2.62%"
+  - link:
+    - /url: /en-int/analysis/alphabet-third-quarter-2026-earnings-review
+  - text: Capital.com 14:13 (UTC), 25 November 2026
+  - 'link "Michael Kramer: Alphabet Third Quarter 2026 Earnings Review"':
+    - /url: /en-int/analysis/alphabet-third-quarter-2026-earnings-review
+  - text: The stock declined 12.6% on 29 October, one day after the company reported its financial results on the afternoon of 28 October.
+  - button "GOOGL -1.77%"
+- contentinfo:
+  - link "Capital.com":
+    - /url: /en-int
+    - img
+  - link:
+    - /url: https://twitter.com/capitalcom
+  - link:
+    - /url: https://www.linkedin.com/company/capital.com/
+  - link:
+    - /url: https://www.instagram.com/capitalcom/
+  - link:
+    - /url: https://www.tiktok.com/@capitalcom_international
+  - link:
+    - /url: https://www.facebook.com/capitalcom/
+  - link:
+    - /url: https://www.reddit.com/r/capitalcom/
+  - link "App Store":
+    - /url: https://capitalcom.onelink.me/700515151?cp_device_id=199d50d7-c19d-42fc-a2b3-7692d978a1e4&af_js_web=true&af_ss_ver=2_9_0&pid=organic_web&af_ss_ui=true
+  - link "Google Play":
+    - /url: https://capitalcom.onelink.me/700515151?af_web_dp=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.capital.trading&cp_device_id=199d50d7-c19d-42fc-a2b3-7692d978a1e4&af_js_web=true&af_ss_ver=2_9_0&pid=organic_web&af_ss_ui=true
+  - link "AppGallery":
+    - /url: https://capitalcom.onelink.me/dooT/?cp_device_id=199d50d7-c19d-42fc-a2b3-7692d978a1e4&af_js_web=true&af_ss_ver=2_9_0&pid=organic_web&af_ss_ui=true
+  - text: "Country / Region:"
+  - button "Hong Kong"
+  - text: "• Language:"
+  - button "English"
+  - text: "Also you can contact us:"
+  - link "+442080899989":
+    - /url: tel:+442080899989
+    - strong: "+442080899989"
+    - strong
+  - text: •
+  - link "support@capital.com":
+    - /url: mailto:support@capital.com
+    - strong: support@capital.com
+  - strong: Trading
+  - text: Trading
+  - link "Trade CFDs":
+    - /url: /en-int/ways-to-trade/cfd-trading
+  - link "Get demo account":
+    - /url: /en-int/trading-platforms/demo-account
+  - link "Get pro account":
+    - /url: /en-int/professional
+  - link "24/5 index CFD trading":
+    - /url: /en-int/ways-to-trade/24h-trading
+  - text: Platforms
+  - link "Web platform":
+    - /url: /en-int/trading-platforms/web-platform
+  - link "Mobile app":
+    - /url: /en-int/trading-platforms/mobile-apps
+  - text: Integrations
+  - link "TradingView":
+    - /url: /en-int/trading-platforms/trading-view
+  - link "MT4":
+    - /url: /en-int/trading-platforms/mt4
+  - link "MT5":
+    - /url: /en-int/trading-platforms/mt5
+  - link "AI Integration":
+    - /url: /en-int/trading-platforms/ai-integration
+  - link "API access":
+    - /url: /en-int/trading-platforms/api-development-guide
+  - text: Learn
+  - link "Trading strategies":
+    - /url: /en-int/learn/trading-strategies
+  - link "Technical analysis":
+    - /url: /en-int/learn/technical-analysis
+  - link "Trading psychology":
+    - /url: /en-int/learn/trading-psychology
+  - link "All resources":
+    - /url: /en-int/learn
+  - link "Market guides":
+    - /url: /en-int/learn/market-guides
+  - link "Glossary":
+    - /url: /en-int/learn/glossary
+  - link "IPO Trading":
+    - /url: /en-int/learn/ipo
+  - text: Trading tools
+  - link "Tools & calculators":
+    - /url: /en-int/tools-and-calculators
+  - strong: Markets
+  - text: Our markets
+  - link "Markets overview":
+    - /url: /en-int/markets
+  - link "Shares":
+    - /url: /en-int/markets/shares
+  - link "Forex":
+    - /url: /en-int/markets/forex
+  - link "Indices":
+    - /url: /en-int/markets/indices
+  - link "Commodities":
+    - /url: /en-int/markets/commodities
+  - link "Cryptocurrencies":
+    - /url: /en-int/markets/cryptocurrencies
+  - link "Bonds":
+    - /url: /en-int/markets/bonds
+  - link "Interest rates":
+    - /url: /en-int/markets/interest-rates
+  - text: Market info
+  - link "Market analysis":
+    - /url: /en-int/analysis
+  - link "Finance news":
+    - /url: /en-int/news
+  - link "Pricing":
+    - /url: /en-int/ways-to-trade/fees-and-charges
+    - strong: Pricing
+  - strong: About
+  - text: Who we are
+  - link "Company":
+    - /url: /en-int/about-us
+  - link "Our offices":
+    - /url: /en-int/about-us/our-offices
+  - link "Press centre":
+    - /url: /en-int/media-centre
+  - link "Investor Relations":
+    - /url: /en-int/about-us/investor-relations
+  - link "Is Capital.com safe?":
+    - /url: /en-int/security-measures
+  - link "Our business model":
+    - /url: /en-int/about-us/how-capital-makes-money
+  - text: Work with us
+  - link "Careers":
+    - /url: /en-int/about-us/careers
+  - link "Partnerships":
+    - /url: /en-int/partnerships
+  - link "Refer a friend":
+    - /url: /en-int/refer-a-friend
+  - text: Help
+  - link "Help centre":
+    - /url: /en-int/help
+  - link "Client vulnerability":
+    - /url: /en-int/help/client-vulnerability
+  - link "Contact us":
+    - /url: /en-int/contact-us
+  - text: Legal
+  - link "Terms & policies":
+    - /url: /en-int/terms-and-policies
+  - link "Complaints":
+    - /url: /en-int/help/complaints
+  - paragraph:
+    - text: CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage.
+    - strong: 80.96% of retail investor accounts lose money when trading CFDs with this provider.
+    - text: You should consider whether you understand how CFDs work and whether you can afford to take the high risk of losing your money.
+  - paragraph
+  - paragraph: "Capital Com Online Investments Ltd is a limited liability company with company number 209236B. Capital Com Online Investments Ltd is a Company registered in the Commonwealth of The Bahamas and authorised by the Securities Commission of The Bahamas with license number SIA-F245. The Company’s registered office is at #3 Bayside Executive Park, Blake Road and West Bay Street, P. O. Box CB 13012, Nassau, The Bahamas."
+  - paragraph: © 2026 Capital Com Online Investments Ltd
+  - link "Sitemap":
+    - /url: /en-int/sitemap
+  - link "Cookie Settings":
+    - /url: ""
+  - link:
+    - /url: /en-int
+  - link "Terms and Policies":
+    - /url: /en-int/terms-and-policies
+  - link "Complaints Procedure (SCB)":
+    - /url: /en-int/help/complaints
+- button
+- alert
+```
+
+# Test source
+
+```ts
+  2   | 
+  3   | export class CTAComponent {
+  4   |   constructor(page, sectionConfig) {
+  5   |     this.page = page;
+  6   |     // this.root = page.locator(sectionConfig.root);
+  7   |     this.actions = sectionConfig.actions || {};
+  8   |     this.helpers = sectionConfig.helpers || {};
+  9   |     this.setup = sectionConfig.setup;
+  10  |     // this.skipRootValidation = sectionConfig.skipRootValidation;
+  11  |     this.root = this.resolveLocator(sectionConfig.root);
+  12  |   }
+  13  | 
+  14  |   async expectVisible() {
+  15  |     await expect(this.root).toBeVisible({ timeout: 20000 });
+  16  |   }
+  17  | 
+  18  |   resolveLocator(locatorConfig) {
+  19  |     if (!locatorConfig) {
+  20  |       throw new Error("Locator is undefined in CTA config");
+  21  |     }
+  22  | 
+  23  |     if (
+  24  |       typeof locatorConfig !== "string" &&
+  25  |       typeof locatorConfig !== "function"
+  26  |     ) {
+  27  |       throw new Error(
+  28  |         `Invalid locator type: ${typeof locatorConfig}. Value: ${JSON.stringify(locatorConfig)}`,
+  29  |       );
+  30  |     }
+  31  | 
+  32  |     if (typeof locatorConfig === "function") {
+  33  |       return locatorConfig(this.page);
+  34  |     }
+  35  | 
+  36  |     if (
+  37  |       locatorConfig.startsWith(":scope") ||
+  38  |       locatorConfig.startsWith("xpath=")
+  39  |     ) {
+  40  |       return this.root.locator(locatorConfig);
+  41  |     }
+  42  | 
+  43  |     return this.page.locator(locatorConfig);
+  44  |   }
+  45  | 
+  46  |   getActionLocator(actionName) {
+  47  |     return this.resolveLocator(this.actions[actionName].locator);
+  48  |   }
+  49  | 
+  50  |   getHelper(helperName) {
+  51  |     return this.resolveLocator(this.helpers[helperName]);
+  52  |   }
+  53  | 
+  54  |   async runSetup() {
+  55  |     if (!this.setup) {
+  56  |       return;
+  57  |     }
+  58  | 
+  59  |     await this.setup({
+  60  |       page: this.page,
+  61  |       getHelper: this.getHelper.bind(this),
+  62  |     });
+  63  |   }
+  64  | 
+  65  |   async runActionSetup(actionName) {
+  66  |     const action = this.actions[actionName];
+  67  | 
+  68  |     if (!action?.setup) {
+  69  |       return;
+  70  |     }
+  71  | 
+  72  |     await action.setup({
+  73  |       page: this.page,
+  74  |       getHelper: this.getHelper.bind(this),
+  75  |       locator: this.getActionLocator(actionName),
+  76  |     });
+  77  | 
+  78  |     // console.log("ACTION SETUP DONE:", actionName);
+  79  |     // console.log("URL:", this.page.url());
+  80  |   }
+  81  | 
+  82  |   async click(actionName, { waitForNewPage = false } = {}) {
+  83  |     console.log("START CLICK", actionName);
+  84  | 
+  85  |     await this.runSetup();
+  86  |     await this.runActionSetup(actionName);
+  87  | 
+  88  |     const action = this.actions[actionName];
+  89  |     let locator = this.getActionLocator(actionName);
+  90  | 
+  91  |     if (action.locatorIndex !== undefined) {
+  92  |       locator = locator.nth(action.locatorIndex);
+  93  |     }
+  94  | 
+  95  |     const count = await locator.count();
+  96  |     console.log("COUNT", actionName, count);
+  97  | 
+  98  |     if (action.optional && count === 0) {
+  99  |       return { skipped: true };
+  100 |     }
+  101 | 
+> 102 |     await expect(locator).toBeVisible();
+      |                           ^ Error: expect(locator).toBeVisible() failed
+  103 |     await expect(locator).toBeEnabled();
+  104 | 
+  105 |     let newPagePromise;
+  106 | 
+  107 |     if (waitForNewPage) {
+  108 |       // newPagePromise = this.page.context().waitForEvent("page");
+  109 |       newPagePromise = this.page.waitForEvent("popup");
+  110 |     }
+  111 | 
+  112 |     // console.log(
+  113 |     //   await locator.evaluate((el) => {
+  114 |     //     const rect = el.getBoundingClientRect();
+  115 |     //     const center = {
+  116 |     //       x: rect.left + rect.width / 2,
+  117 |     //       y: rect.top + rect.height / 2,
+  118 |     //     };
+  119 | 
+  120 |     //     return {
+  121 |     //       text: el.textContent,
+  122 |     //       center,
+  123 |     //       elementAtPoint: document.elementFromPoint(center.x, center.y)
+  124 |     //         ?.outerHTML,
+  125 |     //     };
+  126 |     //   }),
+  127 |     // );
+  128 | 
+  129 |     await locator.click({ timeout: 5000 });
+  130 |     const newPage = newPagePromise ? await newPagePromise : null;
+  131 | 
+  132 |     return { skipped: false, locator, newPage };
+  133 |   }
+  134 | }
+  135 | 
+```
