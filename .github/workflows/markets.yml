@@ -5,7 +5,7 @@ on:
     branches: [main, master, dev, "ci/**"]
   pull_request:
     branches: [main, master, dev, "ci/**"]
-  workflow_dispatch:
+    workflow_dispatch:
 
 permissions:
   contents: write

@@ -72,6 +72,7 @@ export class CTAComponent {
     await action.setup({
       page: this.page,
       getHelper: this.getHelper.bind(this),
+      locator: this.getActionLocator(actionName),
     });
 
     // console.log("ACTION SETUP DONE:", actionName);
@@ -125,7 +126,7 @@ export class CTAComponent {
     //   }),
     // );
 
-    await locator.click({ timeout: 2000 });
+    await locator.click({ timeout: 5000 });
     const newPage = newPagePromise ? await newPagePromise : null;
 
     return { skipped: false, locator, newPage };

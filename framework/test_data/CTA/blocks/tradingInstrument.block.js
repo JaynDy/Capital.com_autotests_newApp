@@ -1,5 +1,17 @@
 import { expect } from "@playwright/test";
 
+// The tooltip is taller than the viewport: scroll with the wheel so the mouse stays inside it
+async function scrollTooltipButtonIntoView(page, button) {
+  const { height } = page.viewportSize();
+  for (let i = 0; i < 10; i++) {
+    const box = await button.boundingBox();
+    if (box && box.y + box.height < height - 20) return;
+    await page.mouse.wheel(0, 150);
+    await page.waitForTimeout(100);
+  }
+  throw new Error("Go to platform button did not scroll into view");
+}
+
 export const tradingInstrument = {
   root: `[data-type="markets_list"]`,
 
@@ -20,11 +32,11 @@ export const tradingInstrument = {
           .nth(2)
           .locator('[data-type="market_go_to_platform_btn"]'),
 
-      setup: async ({ getHelper, page }) => {
+      setup: async ({ getHelper, page, locator }) => {
         const row = getHelper("longPositionToolTip");
-        await row.scrollIntoViewIfNeeded();
-        await page.mouse.wheel(0, 400); // Extra scroll is needed because the tooltip is taller than the viewport and the CTA button becomes visible only after additional scrolling.
         await row.hover();
+        await expect(locator).toBeVisible();
+        await scrollTooltipButtonIntoView(page, locator);
       },
 
       expectation: {
@@ -41,11 +53,11 @@ export const tradingInstrument = {
           .nth(5)
           .locator('[data-type="market_go_to_platform_btn"]'),
 
-      setup: async ({ getHelper, page }) => {
+      setup: async ({ getHelper, page, locator }) => {
         const row = getHelper("shortPositionToolTip");
-        await row.scrollIntoViewIfNeeded();
-        await page.mouse.wheel(0, 450);
         await row.hover();
+        await expect(locator).toBeVisible();
+        await scrollTooltipButtonIntoView(page, locator);
       },
 
       expectation: {
