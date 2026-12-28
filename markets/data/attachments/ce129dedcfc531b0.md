@@ -1,0 +1,465 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: cta/generated.cta.spec.js >> interestRates page | heroBanner | signupBtn
+- Location: tests/cta/generated.cta.spec.js:37:7
+
+# Error details
+
+```
+Test timeout of 30000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e8]: Capital Com MENA Securities Trading LLC is regulated by the Capital Market Authority.
+    - generic [ref=e10]:
+      - link "Capital.com" [ref=e11] [cursor=pointer]:
+        - /url: /en-ae
+        - img [ref=e12]
+      - generic [ref=e17]:
+        - navigation [ref=e18]:
+          - button "Trading" [ref=e19]:
+            - button "Trading" [ref=e20]:
+              - generic [ref=e21]: Trading
+          - button "Markets" [ref=e22]:
+            - button "Markets" [ref=e23]:
+              - generic [ref=e24]: Markets
+          - link "Pricing" [ref=e27] [cursor=pointer]:
+            - /url: /en-ae/ways-to-trade/fees-and-charges
+          - button "About" [ref=e28]:
+            - button "About" [ref=e29]:
+              - generic [ref=e30]: About
+        - button "en" [ref=e31] [cursor=pointer]:
+          - generic [ref=e33]: en
+      - generic [ref=e35]:
+        - button "Log In" [ref=e36] [cursor=pointer]: Log In
+        - button "Open account" [ref=e37] [cursor=pointer]: Open account
+  - generic [ref=e38]:
+    - paragraph [ref=e41]:
+      - generic [ref=e42]:
+        - link "Home" [ref=e43] [cursor=pointer]:
+          - /url: /en-ae
+        - text: •
+      - generic [ref=e44]:
+        - link "Markets overview" [ref=e45] [cursor=pointer]:
+          - /url: /en-ae/markets
+        - text: •
+      - text: Interest rates
+    - generic [ref=e46]:
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - heading "Interest rate and interest rate futures trading" [level=1] [ref=e52]
+          - paragraph [ref=e54]: Central bank instruments across major economies. CFD trading on interest rate products with transparent spreads and 100+ tools.
+          - button "Explore interest rate trading" [ref=e56] [cursor=pointer]
+        - img "laptop" [ref=e59]
+      - generic [ref=e61]:
+        - heading "Our interest rate and interest rate futures markets" [level=2] [ref=e63]
+        - generic [ref=e64]:
+          - separator [ref=e65]
+          - generic [ref=e66]:
+            - generic [ref=e67]:
+              - button [ref=e70]:
+                - textbox "marketlist_search" [ref=e72]:
+                  - /placeholder: Search
+              - generic [ref=e73]: Sell
+              - generic [ref=e74]: Buy
+              - generic [ref=e75]: Spread
+              - generic [ref=e76]: 1D Chg
+              - generic [ref=e77]: 1D Charts
+              - generic [ref=e78]:
+                - generic [ref=e79]: Sellers
+                - generic [ref=e80]: Buyers
+            - generic [ref=e81]:
+              - link "FEIU2027 Euribor Future 96.76 96.78 0.02 -0.01% 20% 80%" [ref=e82] [cursor=pointer]:
+                - /url: /en-ae/markets/interest-rates/euribor-sep-2027
+                - generic [ref=e84]:
+                  - generic [ref=e85]: FEIU2027
+                  - generic [ref=e86]: Euribor Future
+                - generic [ref=e88]: "96.76"
+                - generic [ref=e90]: "96.78"
+                - generic [ref=e92]: "0.02"
+                - generic [ref=e94]: "-0.01%"
+                - img [ref=e96]
+                - generic [ref=e103]:
+                  - generic [ref=e104]: 20%
+                  - generic [ref=e105]: 80%
+              - link "FEIH2027 Euribor Future 96.91 96.93 0.02 +0.02% 13.33% 86.67%" [ref=e106] [cursor=pointer]:
+                - /url: /en-ae/markets/interest-rates/euribor-future
+                - generic [ref=e108]:
+                  - generic [ref=e109]: FEIH2027
+                  - generic [ref=e110]: Euribor Future
+                - generic [ref=e112]: "96.91"
+                - generic [ref=e114]: "96.93"
+                - generic [ref=e116]: "0.02"
+                - generic [ref=e118]: +0.02%
+                - img [ref=e120]
+                - generic [ref=e127]:
+                  - generic [ref=e128]: 13.33%
+                  - generic [ref=e129]: 86.67%
+              - link "SON3M2027 3-month SONIA Future 95.4700 95.4800 0.0100 0.00% 50% 50%" [ref=e130] [cursor=pointer]:
+                - /url: /en-ae/markets/interest-rates/3-month-sonia-jun-2027
+                - generic [ref=e132]:
+                  - generic [ref=e133]: SON3M2027
+                  - generic [ref=e134]: 3-month SONIA Future
+                - generic [ref=e136]: "95.4700"
+                - generic [ref=e138]: "95.4800"
+                - generic [ref=e140]: "0.0100"
+                - generic [ref=e142]: 0.00%
+                - img [ref=e144]
+                - generic [ref=e151]:
+                  - generic [ref=e152]: 50%
+                  - generic [ref=e153]: 50%
+              - link "FEIM2027 Euribor Future 96.79 96.81 0.02 0.00% 33.33% 66.67%" [ref=e154] [cursor=pointer]:
+                - /url: /en-ae/markets/interest-rates/euribor-jun-2027
+                - generic [ref=e156]:
+                  - generic [ref=e157]: FEIM2027
+                  - generic [ref=e158]: Euribor Future
+                - generic [ref=e160]: "96.79"
+                - generic [ref=e162]: "96.81"
+                - generic [ref=e164]: "0.02"
+                - generic [ref=e166]: 0.00%
+                - img [ref=e168]
+                - generic [ref=e175]:
+                  - generic [ref=e176]: 33.33%
+                  - generic [ref=e177]: 66.67%
+              - link "SON3H2027 3-month SONIA Future 95.6375 95.6475 0.0100 0.00% 0% 100%" [ref=e178] [cursor=pointer]:
+                - /url: /en-ae/markets/interest-rates/3-month-sonia-future-4
+                - generic [ref=e180]:
+                  - generic [ref=e181]: SON3H2027
+                  - generic [ref=e182]: 3-month SONIA Future
+                - generic [ref=e184]: "95.6375"
+                - generic [ref=e186]: "95.6475"
+                - generic [ref=e188]: "0.0100"
+                - generic [ref=e190]: 0.00%
+                - img [ref=e192]
+                - generic [ref=e199]:
+                  - generic [ref=e200]: 0%
+                  - generic [ref=e201]: 100%
+              - link "SON3Z2026 3-month SONIA Future 95.8975 95.9075 0.0100 0.00% 20% 80%" [ref=e202] [cursor=pointer]:
+                - /url: /en-ae/markets/interest-rates/3-month-sonia-future-3
+                - generic [ref=e204]:
+                  - generic [ref=e205]: SON3Z2026
+                  - generic [ref=e206]: 3-month SONIA Future
+                - generic [ref=e208]: "95.8975"
+                - generic [ref=e210]: "95.9075"
+                - generic [ref=e212]: "0.0100"
+                - generic [ref=e214]: 0.00%
+                - img [ref=e216]
+                - generic [ref=e222]:
+                  - generic [ref=e223]: 20%
+                  - generic [ref=e224]: 80%
+              - link "SRA 3-month SOFR 95.8766 95.8867 0.0101 0.00% 0% 0%" [ref=e225] [cursor=pointer]:
+                - /url: /en-ae/markets/interest-rates/3-month-sofr
+                - generic [ref=e227]:
+                  - generic [ref=e228]: SRA
+                  - generic [ref=e229]: 3-month SOFR
+                - generic [ref=e231]: "95.8766"
+                - generic [ref=e233]: "95.8867"
+                - generic [ref=e235]: "0.0101"
+                - generic [ref=e237]: 0.00%
+                - img [ref=e239]
+                - generic [ref=e243]:
+                  - generic [ref=e244]: 0%
+                  - generic [ref=e245]: 0%
+              - link "FEIZ2027 Euribor Future 96.78 96.80 0.02 -0.02% 100% 0%" [ref=e246] [cursor=pointer]:
+                - /url: /en-ae/markets/interest-rates/euribor-dec-2027
+                - generic [ref=e248]:
+                  - generic [ref=e249]: FEIZ2027
+                  - generic [ref=e250]: Euribor Future
+                - generic [ref=e252]: "96.78"
+                - generic [ref=e254]: "96.80"
+                - generic [ref=e256]: "0.02"
+                - generic [ref=e258]: "-0.02%"
+                - img [ref=e260]
+                - generic [ref=e266]:
+                  - generic [ref=e267]: 100%
+                  - generic [ref=e268]: 0%
+              - link "SON3U2027 3-month SONIA Future 95.4075 95.4175 0.0100 0.00% 0% 0%" [ref=e269] [cursor=pointer]:
+                - /url: /en-ae/markets/interest-rates/3-month-sonia-sep-2027
+                - generic [ref=e271]:
+                  - generic [ref=e272]: SON3U2027
+                  - generic [ref=e273]: 3-month SONIA Future
+                - generic [ref=e275]: "95.4075"
+                - generic [ref=e277]: "95.4175"
+                - generic [ref=e279]: "0.0100"
+                - generic [ref=e281]: 0.00%
+                - img [ref=e283]
+                - generic [ref=e289]:
+                  - generic [ref=e290]: 0%
+                  - generic [ref=e291]: 0%
+              - link "FF US 30-day Fed Funds Rate 95.7573 95.7674 0.0101 0.00% 0% 0%" [ref=e292] [cursor=pointer]:
+                - /url: /en-ae/markets/interest-rates/us-30-day-fed-funds-rate
+                - generic [ref=e294]:
+                  - generic [ref=e295]: FF
+                  - generic [ref=e296]: US 30-day Fed Funds Rate
+                - generic [ref=e298]: "95.7573"
+                - generic [ref=e300]: "95.7674"
+                - generic [ref=e302]: "0.0101"
+                - generic [ref=e304]: 0.00%
+                - img [ref=e306]
+                - generic [ref=e310]:
+                  - generic [ref=e311]: 0%
+                  - generic [ref=e312]: 0%
+          - generic [ref=e313]: Share prices are indicative and may differ from live market prices.
+      - generic [ref=e315]:
+        - heading "Built into every account" [level=2] [ref=e317]
+        - generic [ref=e318]:
+          - generic [ref=e320]:
+            - generic [ref=e321]:
+              - heading "Every data point, one place" [level=3] [ref=e322]
+              - paragraph [ref=e324]: Market data, analysis tools and portfolio context. Structured for the trade, not the transaction.
+            - link "Explore web platform" [ref=e325] [cursor=pointer]:
+              - /url: /en-ae/trading-platforms/web-platform
+              - generic [ref=e326]: Explore web platform
+          - generic [ref=e328]:
+            - generic [ref=e329]:
+              - heading "Clear costs, full visibility" [level=3] [ref=e330]
+              - paragraph [ref=e332]: Transparent spreads and no hidden charges. A clear cost structure before you commit.
+            - link "Go to pricing" [ref=e333] [cursor=pointer]:
+              - /url: /en-ae/ways-to-trade/fees-and-charges
+              - generic [ref=e334]: Go to pricing
+          - generic [ref=e336]:
+            - generic [ref=e337]:
+              - heading "TradingView and MT4/MT5" [level=3] [ref=e338]
+              - paragraph [ref=e340]: The tools you already use, with the pricing and support of Capital·com.
+            - link "Go to Platforms" [ref=e341] [cursor=pointer]:
+              - /url: /en-ae/trading-platforms
+              - generic [ref=e342]: Go to Platforms
+          - generic [ref=e345]:
+            - heading "Global standards, local delivery" [level=3] [ref=e346]
+            - paragraph [ref=e348]: Regulated across five jurisdictions. Local support available in your language.
+          - generic [ref=e350]:
+            - generic [ref=e351]:
+              - heading "All the tools, no capital required" [level=3] [ref=e352]
+              - paragraph [ref=e354]: Virtual funds, live prices. The features of a live account, before the commitment.
+            - link "Go to demo" [ref=e355] [cursor=pointer]:
+              - /url: /en-ae/trading-platforms/demo-account
+              - generic [ref=e356]: Go to demo
+          - generic [ref=e359]:
+            - heading "Intelligence and risk tools, built in" [level=3] [ref=e360]
+            - paragraph [ref=e362]: AI assistant and analysis tools before the trade. Stop-losses* and take-profit orders throughout.
+      - paragraph [ref=e366]: "*Stop losses are not guaranteed. Guaranteed stop-loss orders are available but incur a fee if triggered."
+      - heading "Interest rates FAQs" [level=2] [ref=e370]
+      - generic [ref=e372]:
+        - group [ref=e373]:
+          - generic "How interest rate trading works" [ref=e374] [cursor=pointer]:
+            - heading "How interest rate trading works" [level=3] [ref=e375]
+        - group [ref=e376]:
+          - generic "What interest rate-linked markets offer" [ref=e377] [cursor=pointer]:
+            - heading "What interest rate-linked markets offer" [level=3] [ref=e378]
+        - group [ref=e379]:
+          - generic "Interest rate trading on Capital·com" [ref=e380] [cursor=pointer]:
+            - heading "Interest rate trading on Capital·com" [level=3] [ref=e381]
+  - contentinfo [ref=e383]:
+    - generic [ref=e384]:
+      - link "Capital.com" [ref=e385] [cursor=pointer]:
+        - /url: /en-ae
+        - img [ref=e386]
+      - generic [ref=e390]:
+        - link [ref=e391] [cursor=pointer]:
+          - /url: https://twitter.com/capital_arabia
+        - link [ref=e392] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/capital.com
+        - link [ref=e393] [cursor=pointer]:
+          - /url: https://www.instagram.com/capitalcomarabia
+        - link [ref=e394] [cursor=pointer]:
+          - /url: https://www.youtube.com/@capital.com.287
+        - link [ref=e395] [cursor=pointer]:
+          - /url: https://www.tiktok.com/@capitalcomarabia?lang=en
+      - generic [ref=e396]:
+        - link "App Store" [ref=e397] [cursor=pointer]:
+          - /url: https://capitalcom.onelink.me/700515151?cp_device_id=77002c2a-acec-4eb6-9860-f6b7a20d1961&af_js_web=true&af_ss_ver=2_9_0&pid=organic_web&af_ss_ui=true
+        - link "Google Play" [ref=e398] [cursor=pointer]:
+          - /url: https://capitalcom.onelink.me/700515151?af_web_dp=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.capital.trading&cp_device_id=77002c2a-acec-4eb6-9860-f6b7a20d1961&af_js_web=true&af_ss_ver=2_9_0&pid=organic_web&af_ss_ui=true
+        - link "AppGallery" [ref=e399] [cursor=pointer]:
+          - /url: https://capitalcom.onelink.me/dooT/?cp_device_id=77002c2a-acec-4eb6-9860-f6b7a20d1961&af_js_web=true&af_ss_ver=2_9_0&pid=organic_web&af_ss_ui=true
+    - generic [ref=e400]:
+      - generic [ref=e401]:
+        - generic [ref=e402]:
+          - generic [ref=e403]:
+            - generic [ref=e404]: "Country / Region:"
+            - button "United Arab Emirates" [ref=e405] [cursor=pointer]:
+              - generic [ref=e407]: United Arab Emirates
+          - generic [ref=e408]: •
+          - generic [ref=e409]:
+            - generic [ref=e410]: "Language:"
+            - button "English" [ref=e411] [cursor=pointer]:
+              - generic [ref=e412]: English
+        - generic [ref=e413]:
+          - generic [ref=e414]: "Also you can contact us:"
+          - link "+971 4 496 8000" [ref=e417] [cursor=pointer]:
+            - /url: tel:+971 4 496 8000
+            - strong [ref=e418]: +971 4 496 8000
+            - strong
+          - generic [ref=e419]: •
+          - link "support@capital.com" [ref=e421] [cursor=pointer]:
+            - /url: mailto:support@capital.com
+            - strong [ref=e422]: support@capital.com
+      - generic [ref=e423]:
+        - generic [ref=e424]:
+          - strong [ref=e426]: Trading
+          - generic [ref=e427]:
+            - generic [ref=e428]:
+              - generic [ref=e429]: Trading
+              - generic [ref=e430]:
+                - link "Trade CFDs" [ref=e432] [cursor=pointer]:
+                  - /url: /en-ae/ways-to-trade/cfd-trading
+                - link "Get demo account" [ref=e434] [cursor=pointer]:
+                  - /url: /en-ae/trading-platforms/demo-account
+                - link "24/5 index CFD trading" [ref=e436] [cursor=pointer]:
+                  - /url: /en-ae/ways-to-trade/24h-trading
+            - generic [ref=e437]:
+              - generic [ref=e438]: Platforms
+              - generic [ref=e439]:
+                - link "Web platform" [ref=e441] [cursor=pointer]:
+                  - /url: /en-ae/trading-platforms/web-platform
+                - link "Mobile app" [ref=e443] [cursor=pointer]:
+                  - /url: /en-ae/trading-platforms/mobile-apps
+            - generic [ref=e444]:
+              - generic [ref=e445]: Integrations
+              - generic [ref=e446]:
+                - link "TradingView" [ref=e448] [cursor=pointer]:
+                  - /url: /en-ae/trading-platforms/trading-view
+                - link "MT4" [ref=e450] [cursor=pointer]:
+                  - /url: /en-ae/trading-platforms/mt4
+                - link "MT5" [ref=e452] [cursor=pointer]:
+                  - /url: /en-ae/trading-platforms/mt5
+                - link "API access" [ref=e454] [cursor=pointer]:
+                  - /url: /en-ae/trading-platforms/api-development-guide
+                - link "AI Integration" [ref=e456] [cursor=pointer]:
+                  - /url: /en-ae/trading-platforms/ai-integration
+            - generic [ref=e457]:
+              - generic [ref=e458]: Learn
+              - generic [ref=e459]:
+                - link "Trading strategies" [ref=e461] [cursor=pointer]:
+                  - /url: /en-ae/learn/trading-strategies
+                - link "Technical analysis" [ref=e463] [cursor=pointer]:
+                  - /url: /en-ae/learn/technical-analysis
+                - link "Trading psychology" [ref=e465] [cursor=pointer]:
+                  - /url: /en-ae/learn/trading-psychology
+                - link "All resources" [ref=e467] [cursor=pointer]:
+                  - /url: /en-ae/learn
+                - link "Market guides" [ref=e469] [cursor=pointer]:
+                  - /url: /en-ae/learn/market-guides
+                - link "Glossary" [ref=e471] [cursor=pointer]:
+                  - /url: /en-ae/learn/glossary
+                - link "IPO Trading" [ref=e473] [cursor=pointer]:
+                  - /url: /en-ae/learn/ipo
+        - generic [ref=e474]:
+          - strong [ref=e476]: Markets
+          - generic [ref=e477]:
+            - generic [ref=e478]:
+              - generic [ref=e479]: Our markets
+              - generic [ref=e480]:
+                - link "Markets overview" [ref=e482] [cursor=pointer]:
+                  - /url: /en-ae/markets
+                - link "Forex" [ref=e484] [cursor=pointer]:
+                  - /url: /en-ae/markets/forex
+                - link "Shares" [ref=e486] [cursor=pointer]:
+                  - /url: /en-ae/markets/shares
+                - link "Indices" [ref=e488] [cursor=pointer]:
+                  - /url: /en-ae/markets/indices
+                - link "Commodities" [ref=e490] [cursor=pointer]:
+                  - /url: /en-ae/markets/commodities
+                - link "Cryptocurrencies" [ref=e492] [cursor=pointer]:
+                  - /url: /en-ae/markets/cryptocurrencies
+                - link "Bonds" [ref=e494] [cursor=pointer]:
+                  - /url: /en-ae/markets/bonds
+                - link "Interest rates" [ref=e496] [cursor=pointer]:
+                  - /url: /en-ae/markets/interest-rates
+            - generic [ref=e497]:
+              - generic [ref=e498]: Market info
+              - link "Market analysis" [ref=e501] [cursor=pointer]:
+                - /url: /en-ae/analysis
+        - link "Pricing" [ref=e504] [cursor=pointer]:
+          - /url: /en-ae/ways-to-trade/fees-and-charges
+          - strong [ref=e505]: Pricing
+        - generic [ref=e506]:
+          - strong [ref=e508]: About
+          - generic [ref=e509]:
+            - generic [ref=e510]:
+              - generic [ref=e511]: Who we are
+              - generic [ref=e512]:
+                - link "Company" [ref=e514] [cursor=pointer]:
+                  - /url: /en-ae/about-us
+                - link "Our offices" [ref=e516] [cursor=pointer]:
+                  - /url: /en-ae/about-us/our-offices
+                - link "Press centre" [ref=e518] [cursor=pointer]:
+                  - /url: /en-ae/media-centre
+                - link "Annual review" [ref=e520] [cursor=pointer]:
+                  - /url: /annual-review-2025-global
+                - link "Investor Relations" [ref=e522] [cursor=pointer]:
+                  - /url: /en-ae/about-us/investor-relations
+                - link "Is capital.com safe?" [ref=e524] [cursor=pointer]:
+                  - /url: /en-ae/security-measures
+                - link "Our business model" [ref=e526] [cursor=pointer]:
+                  - /url: /en-ae/about-us/how-capital-makes-money
+            - generic [ref=e527]:
+              - generic [ref=e528]: Work with us
+              - generic [ref=e529]:
+                - link "Careers" [ref=e531] [cursor=pointer]:
+                  - /url: /en-ae/about-us/careers
+                - link "Partnerships" [ref=e533] [cursor=pointer]:
+                  - /url: /en-ae/partnerships
+            - generic [ref=e534]:
+              - generic [ref=e535]: Help
+              - generic [ref=e536]:
+                - link "Help centre" [ref=e538] [cursor=pointer]:
+                  - /url: /en-ae/help
+                - link "Client vulnerability" [ref=e540] [cursor=pointer]:
+                  - /url: /en-ae/help/client-vulnerability
+                - link "Contact us" [ref=e542] [cursor=pointer]:
+                  - /url: /en-ae/contact-us
+            - generic [ref=e543]:
+              - generic [ref=e544]: Legal
+              - generic [ref=e545]:
+                - link "Terms & policies" [ref=e547] [cursor=pointer]:
+                  - /url: /en-ae/terms-and-policies
+                - link "Complaints" [ref=e549] [cursor=pointer]:
+                  - /url: /en-ae/help/complaints
+    - generic [ref=e551]:
+      - paragraph [ref=e552]:
+        - strong [ref=e553]: Over-the-counter leveraged derivative contracts, including contracts for difference and spot foreign exchange products are complex financial instruments and carries a high degree of risk of losing money rapidly due to leverage. Trading Over-the-Counter leveraged derivatives may not be suitable for all investors. Before engaging in any trading activities, you should carefully consider your investment objectives, risk tolerance, and financial situation. Please seek independent financial advice before trading if necessary.
+      - paragraph [ref=e554]: Capital Com MENA Securities Trading L.L.C. is a limited liability company with company number 1994695. Capital Com MENA Securities Trading L.L.C. is a Company registered in Dubai, United Arab Emirates, and authorised by the Capital Market Authority with license number 20200000176. The company engages in financial and investment activities under Category One – Dealing in Securities which include (a) Financial Products dealer, (b) Trading broker in the international markets and (c) Trading broker of OTC derivatives and currencies in the spot market. The Company’s registered office is at Jumeirah Emirates Towers, Emirates Towers Offices, Level 24, Dubai, UAE. Capital Com MENA Securities Trading L.L.C. is an execution only service provider and does not provide investment advice. Capital Com MENA Securities Trading L.L.C. may publish general market commentary from time to time. Where it does, the material published does not constitute advice, or a solicitation, or a recommendation to a transaction in any financial instrument. Capital Com MENA Securities Trading L.L.C. accepts no responsibility for any use of the content presented and any consequences of that use. No representation or warranty is given as to the completeness of this information. Anyone acting on the information provided does so at their own risk. The information contained herein is not intended for distribution to residents in any country where such distribution or use would contravene any local law or regulatory requirement. Our products and services are not available to embargoed or sanctioned countries. The information is not intended for distribution to, or use by, any person in any country or jurisdiction where such distribution or use would be contrary to local law or regulation.
+    - generic [ref=e555]:
+      - paragraph [ref=e556]: © 2026 Capital Com Mena Securities Trading LLC
+      - generic [ref=e557]:
+        - link "Sitemap" [ref=e558] [cursor=pointer]:
+          - /url: /en-ae/sitemap
+        - link "Cookie Settings" [ref=e559] [cursor=pointer]:
+          - /url: ""
+        - link "Clients Funds" [ref=e560] [cursor=pointer]:
+          - /url: /en-ae/about-us/what-capital-does-with-your-money
+        - link "Terms and Policies" [ref=e561] [cursor=pointer]:
+          - /url: /en-ae/terms-and-policies
+        - link "Complaints Procedure CCMENA" [ref=e562] [cursor=pointer]:
+          - /url: /en-ae/help/complaints
+  - generic [ref=e565]:
+    - generic [ref=e566]:
+      - heading "Hey, looks like you’re in United States" [level=3] [ref=e568]
+      - paragraph [ref=e569]: The products and services listed on this website are not available in United States.
+    - button "Stay here" [ref=e571] [cursor=pointer]
+  - button [ref=e572] [cursor=pointer]
+  - dialog "Cookie banner" [ref=e574]:
+    - generic [ref=e575]:
+      - paragraph [ref=e577]:
+        - text: We use cookies to enhance site navigation, personalise content and ads, and analyse site usage. You can change your cookie settings at any time. For more information, please see our
+        - link "More information about your privacy, opens in a new tab" [active] [ref=e578] [cursor=pointer]:
+          - /url: https://capital.com/cookies-policy-mena
+          - text: Cookie Policy
+        - text: .
+      - generic [ref=e579]:
+        - button "Reject all" [ref=e580] [cursor=pointer]
+        - button "Allow all cookies" [ref=e581] [cursor=pointer]
+        - button "Cookie settings" [ref=e582] [cursor=pointer]
+  - alert [ref=e583]
+```
