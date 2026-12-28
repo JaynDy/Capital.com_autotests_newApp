@@ -1,15 +1,18 @@
 import { expect } from "@playwright/test";
 
-// The tooltip is taller than the viewport: scroll with the wheel so the mouse stays inside it
-async function scrollTooltipButtonIntoView(page, button) {
-  const { height } = page.viewportSize();
-  for (let i = 0; i < 10; i++) {
-    const box = await button.boundingBox();
-    if (box && box.y + box.height < height - 20) return;
-    await page.mouse.wheel(0, 150);
-    await page.waitForTimeout(100);
-  }
-  throw new Error("Go to platform button did not scroll into view");
+// The tooltip opens below the row and is taller than the space left under a low row:
+// scroll first, then hover, so the mouse never leaves the tooltip
+async function openTooltip(row, button) {
+  await row.evaluate((el) => {
+    const headerBottom =
+      document.querySelector("#header")?.getBoundingClientRect().bottom ?? 0;
+    window.scrollBy({
+      top: el.getBoundingClientRect().top - headerBottom - 10,
+      behavior: "instant",
+    });
+  });
+  await row.hover();
+  await expect(button).toBeVisible();
 }
 
 export const tradingInstrument = {
@@ -32,11 +35,8 @@ export const tradingInstrument = {
           .nth(2)
           .locator('[data-type="market_go_to_platform_btn"]'),
 
-      setup: async ({ getHelper, page, locator }) => {
-        const row = getHelper("longPositionToolTip");
-        await row.hover();
-        await expect(locator).toBeVisible();
-        await scrollTooltipButtonIntoView(page, locator);
+      setup: async ({ getHelper, locator }) => {
+        await openTooltip(getHelper("longPositionToolTip"), locator);
       },
 
       expectation: {
@@ -53,11 +53,8 @@ export const tradingInstrument = {
           .nth(5)
           .locator('[data-type="market_go_to_platform_btn"]'),
 
-      setup: async ({ getHelper, page, locator }) => {
-        const row = getHelper("shortPositionToolTip");
-        await row.hover();
-        await expect(locator).toBeVisible();
-        await scrollTooltipButtonIntoView(page, locator);
+      setup: async ({ getHelper, locator }) => {
+        await openTooltip(getHelper("shortPositionToolTip"), locator);
       },
 
       expectation: {
