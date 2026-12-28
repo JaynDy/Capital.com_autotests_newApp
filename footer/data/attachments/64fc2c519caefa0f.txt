@@ -1,3 +1,0 @@
-USER: unregistered
-EXPECTATION:  { type: 'redirect', page: 'complaints' }
-START CLICK complaintsProcedureLink
